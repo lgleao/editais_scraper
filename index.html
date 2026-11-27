@@ -3,68 +3,455 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rastreia Editais</title>
+    <title>Rastreia Editais — FAPEAL, FAPs e Concursos</title>
     <style>
-        :root { --primaria: #2563eb; --fundo: #f8fafc; --texto: #1e293b; }
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-        body { font-family: system-ui, -apple-system, sans-serif; background: var(--fundo); color: var(--texto); padding: 20px; }
-        
-        .container { max-width: 1000px; margin: 0 auto; }
-        header { text-align: center; margin-bottom: 30px; }
-        
-        .controles { display: flex; flex-direction: column; gap: 15px; margin-bottom: 30px; }
-        
-        .barra-pesquisa { display: flex; gap: 10px; }
-        input[type="text"], select { padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 16px; }
-        input[type="text"] { flex-grow: 1; }
-        select { width: 200px; background-color: white; cursor: pointer; }
-        
-        .filtros { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
-        .btn-filtro { padding: 8px 16px; border: none; border-radius: 20px; background: #e2e8f0; cursor: pointer; transition: 0.2s; font-weight: 500; }
-        .btn-filtro:hover, .btn-filtro.ativo { background: var(--primaria); color: white; }
-        
-        .grid-editais { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
-        
-        .card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); display: flex; flex-direction: column; }
-        .card-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 10px; }
-        .card h3 { font-size: 1.1em; color: var(--primaria); flex-grow: 1; padding-right: 10px; }
-        .badge-uf { background: #1e293b; color: white; padding: 4px 8px; border-radius: 6px; font-size: 0.8em; font-weight: bold; }
-        
-        .card p { font-size: 0.9em; color: #475569; margin-bottom: 15px; flex-grow: 1; }
-        .metadados { display: flex; justify-content: space-between; font-size: 0.85em; font-weight: bold; margin-bottom: 15px; padding-bottom: 10px; border-bottom: 1px solid #e2e8f0; }
-        .tags { display: flex; gap: 5px; flex-wrap: wrap; margin-bottom: 15px; }
-        .tag { background: #dbeafe; color: #1e40af; padding: 4px 10px; border-radius: 12px; font-size: 0.75em; font-weight: 600; text-transform: uppercase; }
-        
-        .btn-link { background: var(--primaria); color: white; text-align: center; padding: 10px; border-radius: 6px; text-decoration: none; font-weight: bold; transition: 0.2s; }
-        .btn-link:hover { background: #1d4ed8; }
+        :root {
+            --primaria: #1d4ed8;
+            --primaria-escura: #1e40af;
+            --fapeal: #0f766e;
+            --fapeal-claro: #ccfbf1;
+            --fundo: #f1f5f9;
+            --superficie: #ffffff;
+            --texto: #0f172a;
+            --texto-suave: #475569;
+            --borda: #cbd5e1;
+            --borda-suave: #e2e8f0;
+            --verde-bg: #dcfce7;
+            --verde-fg: #166534;
+            --azul-bg: #dbeafe;
+            --azul-fg: #1e40af;
+            --ambar-bg: #fef3c7;
+            --ambar-fg: #92400e;
+            --cinza-bg: #e2e8f0;
+            --cinza-fg: #334155;
+            --vermelho-bg: #fee2e2;
+            --vermelho-fg: #991b1b;
+        }
 
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            background: var(--fundo);
+            color: var(--texto);
+            padding: 24px 16px 48px;
+            line-height: 1.45;
+        }
+
+        .container { max-width: 1180px; margin: 0 auto; }
+
+        header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #0f766e 100%);
+            color: white;
+            padding: 28px 24px;
+            border-radius: 16px;
+            margin-bottom: 24px;
+            box-shadow: 0 10px 25px -5px rgb(15 23 42 / 0.25);
+        }
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        header h1 { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; }
+        .subtitulo { color: #cbd5e1; font-size: 0.95rem; margin-top: 4px; }
+        .ultima-atualizacao {
+            font-size: 0.8rem;
+            background: rgb(255 255 255 / 0.14);
+            padding: 6px 12px;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        .kpis {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 18px;
+        }
+        .kpi-pill {
+            border: 1px solid rgb(255 255 255 / 0.22);
+            background: rgb(255 255 255 / 0.1);
+            color: white;
+            padding: 8px 14px;
+            border-radius: 10px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: background 0.18s, transform 0.18s;
+        }
+        .kpi-pill:hover { background: rgb(255 255 255 / 0.22); transform: translateY(-1px); }
+        .kpi-pill strong { font-size: 1rem; margin-right: 4px; }
+
+        .abas {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+        .btn-aba {
+            padding: 10px 18px;
+            border: 1px solid var(--borda);
+            border-radius: 10px;
+            background: var(--superficie);
+            color: var(--texto);
+            font-weight: 600;
+            font-size: 0.92rem;
+            cursor: pointer;
+            transition: all 0.18s;
+        }
+        .btn-aba:hover { border-color: var(--primaria); color: var(--primaria); }
+        .btn-aba.ativo { background: var(--primaria); border-color: var(--primaria); color: white; }
+        .btn-aba.destaque-fapeal { border-color: var(--fapeal); color: var(--fapeal); }
+        .btn-aba.destaque-fapeal.ativo { background: var(--fapeal); border-color: var(--fapeal); color: white; }
+
+        .painel-controles {
+            background: var(--superficie);
+            padding: 18px;
+            border-radius: 14px;
+            border: 1px solid var(--borda-suave);
+            box-shadow: 0 2px 6px rgb(15 23 42 / 0.05);
+            margin-bottom: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .barra-filtros {
+            display: grid;
+            grid-template-columns: 2fr repeat(4, minmax(130px, 1fr));
+            gap: 10px;
+        }
+        input[type="text"], select {
+            padding: 10px 12px;
+            border: 1px solid var(--borda);
+            border-radius: 8px;
+            font-size: 0.92rem;
+            background: white;
+            color: var(--texto);
+            width: 100%;
+        }
+        input[type="text"]:focus, select:focus {
+            outline: 2px solid rgb(29 78 216 / 0.25);
+            border-color: var(--primaria);
+        }
+
+        .filtros-categorias {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .btn-filtro {
+            padding: 6px 14px;
+            border: 1px solid var(--borda-suave);
+            border-radius: 999px;
+            background: #f8fafc;
+            color: var(--texto-suave);
+            cursor: pointer;
+            transition: all 0.18s;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+        .btn-filtro:hover, .btn-filtro.ativo {
+            background: var(--primaria);
+            border-color: var(--primaria);
+            color: white;
+        }
+
+        .barra-resumo {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 16px;
+            font-size: 0.9rem;
+            color: var(--texto-suave);
+            flex-wrap: wrap;
+        }
+        .btn-limpar {
+            background: transparent;
+            border: 1px solid var(--borda);
+            color: var(--texto-suave);
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.82rem;
+            font-weight: 600;
+        }
+        .btn-limpar:hover { background: var(--superficie); color: var(--texto); }
+
+        .grid-editais {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 18px;
+        }
+
+        .card {
+            background: var(--superficie);
+            padding: 20px;
+            border-radius: 14px;
+            border: 1px solid var(--borda-suave);
+            box-shadow: 0 4px 10px -2px rgb(15 23 42 / 0.06);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .card.card-fapeal {
+            border-top: 4px solid var(--fapeal);
+        }
+        .card.card-fomento {
+            border-top: 4px solid var(--primaria);
+        }
+
+        .card-badges {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .badge {
+            padding: 3px 9px;
+            border-radius: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.02em;
+        }
+        .badge-fonte { background: var(--azul-bg); color: var(--azul-fg); }
+        .badge-fonte-fapeal { background: var(--fapeal); color: white; }
+        .badge-fonte-pci { background: #ede9fe; color: #5b21b6; }
+        .badge-uf { background: #1e293b; color: white; }
+        .badge-status-aberto { background: var(--verde-bg); color: var(--verde-fg); }
+        .badge-status-vigente { background: var(--azul-bg); color: var(--azul-fg); }
+        .badge-status-em_julgamento { background: var(--ambar-bg); color: var(--ambar-fg); }
+        .badge-status-encerrado { background: var(--cinza-bg); color: var(--cinza-fg); }
+        .badge-status-nao_informado { background: var(--cinza-bg); color: var(--cinza-fg); }
+        .badge-edital-num { background: #f1f5f9; color: #334155; border: 1px solid var(--borda); }
+        .badge-pdf { background: #ecfeff; color: #155e75; border: 1px solid #a5f3fc; }
+        .badge-subtipo { background: var(--ambar-bg); color: var(--ambar-fg); }
+
+        .card h3 {
+            font-size: 1.04rem;
+            color: var(--texto);
+            line-height: 1.35;
+        }
+        .card-orgao {
+            font-size: 0.8rem;
+            color: var(--texto-suave);
+            margin-top: -6px;
+        }
+        .card-descricao {
+            font-size: 0.88rem;
+            color: var(--texto-suave);
+            flex-grow: 1;
+        }
+
+        .metadados {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 8px;
+            padding: 10px 12px;
+            background: #f8fafc;
+            border-radius: 10px;
+            border: 1px solid var(--borda-suave);
+            font-size: 0.82rem;
+        }
+        .meta-item { display: flex; flex-direction: column; }
+        .meta-label { font-size: 0.7rem; text-transform: uppercase; color: #64748b; font-weight: 700; }
+        .meta-valor { font-weight: 700; color: var(--texto); }
+        .meta-urgente { color: var(--vermelho-fg); }
+
+        .elegibilidade {
+            display: flex;
+            gap: 5px;
+            flex-wrap: wrap;
+            align-items: center;
+            font-size: 0.76rem;
+        }
+        .chip-eleg {
+            background: #f0fdfa;
+            color: #115e59;
+            border: 1px solid #99f6e4;
+            padding: 2px 8px;
+            border-radius: 999px;
+            font-weight: 600;
+        }
+
+        .tags { display: flex; gap: 5px; flex-wrap: wrap; }
+        .tag {
+            background: #eff6ff;
+            color: #1d4ed8;
+            padding: 3px 9px;
+            border-radius: 999px;
+            font-size: 0.72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+        }
+
+        .anexos {
+            border-top: 1px solid var(--borda-suave);
+            padding-top: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .anexos-titulo {
+            font-size: 0.74rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #64748b;
+        }
+        .anexo-link {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 0.8rem;
+            color: var(--primaria-escura);
+            text-decoration: none;
+            padding: 4px 8px;
+            border-radius: 6px;
+            background: #f8fafc;
+            border: 1px solid var(--borda-suave);
+        }
+        .anexo-link:hover { background: #eff6ff; border-color: #93c5fd; }
+        .anexo-tipo {
+            font-size: 0.68rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 1px 6px;
+            border-radius: 4px;
+            background: #e2e8f0;
+            color: #334155;
+            flex-shrink: 0;
+        }
+        .anexo-tipo-retificacao { background: var(--ambar-bg); color: var(--ambar-fg); }
+        .anexo-tipo-edital { background: var(--verde-bg); color: var(--verde-fg); }
+        .anexo-tipo-resultado { background: #ede9fe; color: #5b21b6; }
+        .anexo-texto {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+        }
+        .anexos details summary {
+            cursor: pointer;
+            font-size: 0.78rem;
+            color: var(--primaria);
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
+        .btn-link {
+            background: var(--primaria);
+            color: white;
+            text-align: center;
+            padding: 10px 14px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.9rem;
+            transition: background 0.18s;
+            margin-top: auto;
+        }
+        .btn-link:hover { background: var(--primaria-escura); }
+        .card-fapeal .btn-link { background: var(--fapeal); }
+        .card-fapeal .btn-link:hover { background: #115e59; }
+
+        .paginacao {
+            display: flex;
+            justify-content: center;
+            margin-top: 26px;
+        }
+        .btn-carregar-mais {
+            padding: 12px 28px;
+            border: none;
+            border-radius: 10px;
+            background: var(--texto);
+            color: white;
+            font-weight: 700;
+            font-size: 0.92rem;
+            cursor: pointer;
+            transition: opacity 0.18s;
+        }
+        .btn-carregar-mais:hover { opacity: 0.88; }
+
+        .estado-vazio {
+            grid-column: 1 / -1;
+            text-align: center;
+            padding: 48px 20px;
+            background: var(--superficie);
+            border-radius: 14px;
+            border: 1px dashed var(--borda);
+            color: var(--texto-suave);
+        }
+
+        @media (max-width: 900px) {
+            .barra-filtros { grid-template-columns: 1fr 1fr; }
+            .barra-filtros input[type="text"] { grid-column: 1 / -1; }
+        }
         @media (max-width: 600px) {
-            .barra-pesquisa { flex-direction: column; }
-            select { width: 100%; }
+            .barra-filtros { grid-template-columns: 1fr; }
+            .grid-editais { grid-template-columns: 1fr; }
+            header { padding: 20px 16px; }
         }
     </style>
 </head>
 <body>
     <div class="container">
         <header>
-            <h1>Rastreia Editais</h1>
+            <div class="header-top">
+                <div>
+                    <h1>Rastreia Editais</h1>
+                    <p class="subtitulo">Fomento à Pesquisa e Inovação (FAPEAL &amp; FAPs do Brasil) + Concursos Públicos</p>
+                </div>
+                <span class="ultima-atualizacao" id="ultima-atualizacao">Carregando status...</span>
+            </div>
+            <div class="kpis" id="kpis-resumo"></div>
         </header>
 
-        <div class="controles">
-            <div class="barra-pesquisa">
-                <input type="text" id="busca" placeholder="Busque por cargo, cidade ou banca...">
-                <select id="filtro-estado">
+        <nav class="abas" aria-label="Tipo de editais" id="abas-tipo">
+            <button class="btn-aba ativo" data-aba="todos">Todos os Editais</button>
+            <button class="btn-aba destaque-fapeal" data-aba="fapeal">Foco: FAPEAL (AL)</button>
+            <button class="btn-aba" data-aba="fomento">Pesquisa &amp; Fomento (FAPs)</button>
+            <button class="btn-aba" data-aba="concurso">Concursos Públicos</button>
+        </nav>
+
+        <section class="painel-controles" aria-label="Filtros de busca">
+            <div class="barra-filtros">
+                <input type="text" id="busca" placeholder="Busque por edital, nº, bolsa, programa, cargo, instituição ou elegibilidade...">
+                <select id="filtro-fonte" aria-label="Filtrar por fonte ou fundação">
+                    <option value="todos">Todas as Fontes</option>
+                </select>
+                <select id="filtro-estado" aria-label="Filtrar por estado">
                     <option value="todos">Todos os Estados</option>
-                    <!-- Options criadas JS -->
+                </select>
+                <select id="filtro-status" aria-label="Filtrar por status">
+                    <option value="todos">Todos os Status</option>
+                    <option value="aberto">Abertos</option>
+                    <option value="vigente">Vigentes</option>
+                    <option value="em_julgamento">Em julgamento</option>
+                    <option value="encerrado">Encerrados</option>
+                </select>
+                <select id="ordenacao" aria-label="Ordenar resultados">
+                    <option value="relevancia">Destaque (FAPEAL / FAPs)</option>
+                    <option value="recentes">Mais recentes</option>
+                    <option value="prazo">Prazo mais próximo</option>
+                    <option value="az">Título (A–Z)</option>
                 </select>
             </div>
-            <div class="filtros" id="botoes-filtro">
-                <!-- Botoes gerados JS -->
-            </div>
+            <div class="filtros-categorias" id="botoes-filtro"></div>
+        </section>
+
+        <div class="barra-resumo">
+            <span id="contador-resultados">Carregando editais...</span>
+            <button type="button" class="btn-limpar" id="btn-limpar" hidden>Limpar filtros</button>
         </div>
 
-        <div class="grid-editais" id="lista-concursos">
-            <p>Carregando dados...</p>
+        <main class="grid-editais" id="lista-concursos">
+            <p class="estado-vazio">Carregando dados...</p>
+        </main>
+
+        <div class="paginacao" id="container-paginacao" hidden>
+            <button type="button" class="btn-carregar-mais" id="btn-carregar-mais">Carregar mais editais</button>
         </div>
     </div>
 

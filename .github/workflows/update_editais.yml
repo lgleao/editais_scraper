@@ -1,0 +1,61 @@
+name: Atualizar Editais (FAPEAL, FAPs e Concursos)
+
+on:
+  schedule:
+    # Executa diariamente às 06h00 BRT (09h00 UTC)
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: "Fontes a coletar (ex.: all, faps, fapeal, nordeste, pci)"
+        required: false
+        default: "all"
+      max_pdfs:
+        description: "Limite de PDFs analisados por execução"
+        required: false
+        default: "30"
+
+permissions:
+  contents: write
+
+jobs:
+  update-editais:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      - name: Restaurar cache de metadados de PDF
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: pdf-meta-cache-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: |
+            pdf-meta-cache-${{ runner.os }}-
+
+      - name: Executar coletor de editais
+        env:
+          INPUT_SOURCES: ${{ github.event.inputs.sources || 'all' }}
+          INPUT_MAX_PDFS: ${{ github.event.inputs.max_pdfs || '30' }}
+        run: python scraper.py --sources "$INPUT_SOURCES" --max-pdfs "$INPUT_MAX_PDFS"
+
+      - name: Commit e push se houver atualização
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add editais.json meta.json
+          if git diff --staged --quiet; then
+            echo "Sem alterações em editais.json ou meta.json."
+          else
+            git commit -m "chore: atualiza editais (FAPEAL, FAPs e concursos)"
+            git push
+          fi
