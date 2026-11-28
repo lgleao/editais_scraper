@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-11-27T17:20:46Z",
-  "total_editais": 811,
+  "atualizado_em": "2026-11-28T17:32:23Z",
+  "total_editais": 809,
   "por_tipo": {
     "fomento": 161,
-    "concurso": 650
+    "concurso": 648
   },
   "por_fonte": {
     "FAPEAL": 37,
@@ -12,9 +12,9 @@
     "FAPESB": 60,
     "FAPEMA": 33,
     "FAPESQ": 9,
-    "PCI Concursos": 650
+    "PCI Concursos": 648
   },
-  "pdfs_processados": 40,
+  "pdfs_processados": 30,
   "fontes_execucao": {
     "FAPEAL": {
       "slug": "fapeal",
@@ -28,8 +28,9 @@
     },
     "FAPESB": {
       "slug": "fapesb",
-      "status": "ok",
-      "quantidade": 60
+      "status": "erro_cache_preservado",
+      "quantidade": 60,
+      "erro": "HTTPSConnectionPool(host='www.fapesb.ba.gov.br', port=443): Max retries exceeded with url: /wp-json/wp/v2/categories?per_page=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fapesb.ba.gov.br', port=443) at 0x72de495db4d0>, 'Connection to www.fapesb.ba.gov.br timed out. (connect timeout=18)'))"
     },
     "FAPEMA": {
       "slug": "fapema",
@@ -38,18 +39,20 @@
     },
     "FAPITEC": {
       "slug": "fapitec",
-      "status": "ok",
-      "quantidade": 12
+      "status": "cache_preservado",
+      "quantidade": 12,
+      "aviso": "Coleta retornou 0 itens; registros anteriores preservados."
     },
     "FAPESQ": {
       "slug": "fapesq",
-      "status": "ok",
-      "quantidade": 9
+      "status": "cache_preservado",
+      "quantidade": 9,
+      "aviso": "Coleta retornou 0 itens; registros anteriores preservados."
     },
     "PCI Concursos": {
       "slug": "pci",
       "status": "ok",
-      "quantidade": 650
+      "quantidade": 648
     }
   }
 }
