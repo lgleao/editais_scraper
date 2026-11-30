@@ -1643,72 +1643,6 @@
     "vagas": null
   },
   {
-    "id": "08b9b5fb6396902d",
-    "titulo": "EDITAL FAPITEC/SE Nº 01/2025 – SELEÇÃO E CREDENCIAMENTO DE CONSULTORIA ESPECIALIZADA AD HOC PARA ANÁLISE TÉCNICO-CIENTÍFICA DE PROPOSTAS DE PESQUISA E DESENVOLVIMENTO",
-    "descricao": "EDITAL FAPITEC/SE Nº 01/2025 – SELEÇÃO E CREDENCIAMENTO DE CONSULTORIA ESPECIALIZADA AD HOC PARA ANÁLISE TÉCNICO-CIENTÍFICA DE PROPOSTAS DE PESQUISA E DESENVOLVIMENTO 1. DO OBJETO O presente edital tem por objeto normatizar o processo de credenciamento de cons...",
-    "link": "https://fapitec.se.gov.br/editais-abertos/edital-fapitec-se-no-01-2025-selecao-e-credenciamento-de-consultoriaespecializada-ad-hoc-para-analise-tecnico-cientifica-de-propostas-depesquisa-e-desenvolvimento/",
-    "uf": "SE",
-    "categorias": [
-      "inovacao",
-      "pesquisa"
-    ],
-    "tipo": "fomento",
-    "subtipo": "edital",
-    "fonte": "FAPITEC",
-    "orgao": "Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE)",
-    "status": "aberto",
-    "numero_edital": "01/2025",
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "Fluxo contínuo",
-    "valor_fomento": null,
-    "elegibilidade": [
-      "Mestres / Mestrandos",
-      "Pesquisadores (ICT)",
-      "Startups / Empreendedores"
-    ],
-    "modalidades": [
-      "Inovação e Empreendedorismo",
-      "Auxílio à Pesquisa"
-    ],
-    "abrangencia": "estadual",
-    "anexos": [
-      {
-        "titulo": "Edital PDF",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2025/09/edital-01.2025-credenciamento.pdf",
-        "tipo": "edital"
-      },
-      {
-        "titulo": "EDITAL",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/05/edital-01.2025-credenciamento.att_.pdf",
-        "tipo": "edital"
-      },
-      {
-        "titulo": "ANEXO III – TERMO DE REFERÊNCIA",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2025/09/ANEXO-III-–-TERMO-DE-REFERENCIA-EDITAL-DE-CREDENCIAMENTO-N.-01.2025.pdf",
-        "tipo": "formulario"
-      },
-      {
-        "titulo": "ANEXO IV – MINUTA DO TERMO DE CONTRATO",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2025/09/ANEXO-IV-MINUTA-DO-TERMO-DE-CONTRATO.pdf",
-        "tipo": "formulario"
-      },
-      {
-        "titulo": "1º TERMO DE APOSTILAMENTO",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/03/1o-Termo-de-Apostilamento.pdf",
-        "tipo": "anexo"
-      },
-      {
-        "titulo": "2º TERMO DE APOSTILAMENTO",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/08/2o-TERMO-DE-APOSTILAMENTO.pdf",
-        "tipo": "anexo"
-      }
-    ],
-    "pdf_extraido": true,
-    "salario": null,
-    "vagas": null
-  },
-  {
     "id": "2c8a88a7be3c5541",
     "titulo": "Chamada Transnacional Conjunta 2026 - Gestão Sustentável dos Recursos Hídricos (Water4All)",
     "descricao": "Proposals Chamada Transnacional Conjunta 2026 - Gestão Sustentável dos Recursos Hídricos (Water4All) A Parceria Europeia para a Segurança Hídrica ( Water4All ) lançou, no dia 8 de setembro de 2026, no âmbito do programa europeu de apoio à pesquisa e à inovação...",
@@ -1766,46 +1700,6 @@
     "vagas": null
   },
   {
-    "id": "371d3ab4cfc7c071",
-    "titulo": "EDITAL FAPITEC/SE/SEMAC Nº 14/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI)",
-    "descricao": "EDITAL FAPITEC/SE/SEMAC Nº 14/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI) 1. APRESENTAÇÃO A Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE), em parceria com a ...",
-    "link": "https://fapitec.se.gov.br/editais-abertos/edital-fapitec-se-semac-no-14-2026-programa-de-apoio-a-pesquisa-e-desenvolvimento-tecnologico-em-instituicoes-estaduais-bolsas-dti/",
-    "uf": "SE",
-    "categorias": [
-      "bolsas",
-      "inovacao",
-      "pesquisa"
-    ],
-    "tipo": "fomento",
-    "subtipo": "edital",
-    "fonte": "FAPITEC",
-    "orgao": "Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE)",
-    "status": "aberto",
-    "numero_edital": "14/2026",
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-12-15",
-    "valor_fomento": "R$ 1.123.200,00",
-    "elegibilidade": [
-      "Mestres / Mestrandos"
-    ],
-    "modalidades": [
-      "Inovação e Empreendedorismo",
-      "Bolsa de Pesquisa / DTI"
-    ],
-    "abrangencia": "estadual",
-    "anexos": [
-      {
-        "titulo": "EDITAL",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/11/Edital-no-14-2026-Bolsas-DTI-SEMAC.pdf",
-        "tipo": "edital"
-      }
-    ],
-    "pdf_extraido": true,
-    "salario": null,
-    "vagas": null
-  },
-  {
     "id": "3c54d5a60debe97b",
     "titulo": "Chamada Transnacional Conjunta - FOREST 2026",
     "descricao": "Proposals Chamada Transnacional Conjunta - FOREST 2026 A Parceria Europeia FOREST (Florestas, silvicultura e o setor de base florestal: pesquisa e inovação para uma transição sustentável) lançou, no dia 15 de setembro de 2026, sua primeira chamada transnaciona...",
@@ -1841,6 +1735,11 @@
       {
         "titulo": "Diretrizes",
         "url": "https://www.fapeam.am.gov.br/wp-content/uploads/2026/10/Chamada-FOREST-2026-Resolucao-CD-038-2026-Proc.-2780-2026-03.pdf",
+        "tipo": "edital"
+      },
+      {
+        "titulo": "Diretrizes",
+        "url": "https://www2.facepe.br/wp-content/uploads/2026/11/Diretrizes-Forest-FACEPE.pdf",
         "tipo": "edital"
       }
     ],
@@ -3928,6 +3827,110 @@
     "vagas": null
   },
   {
+    "id": "371d3ab4cfc7c071",
+    "titulo": "EDITAL FAPITEC/SE/SEMAC Nº 14/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI)",
+    "descricao": "EDITAL FAPITEC/SE/SEMAC Nº 14/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI) 1. APRESENTAÇÃO A Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE), em parceria com a ...",
+    "link": "https://fapitec.se.gov.br/editais-abertos/edital-fapitec-se-semac-no-14-2026-programa-de-apoio-a-pesquisa-e-desenvolvimento-tecnologico-em-instituicoes-estaduais-bolsas-dti/",
+    "uf": "SE",
+    "categorias": [
+      "bolsas",
+      "inovacao",
+      "pesquisa"
+    ],
+    "tipo": "fomento",
+    "subtipo": "edital",
+    "fonte": "FAPITEC",
+    "orgao": "Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE)",
+    "status": "aberto",
+    "numero_edital": "14/2026",
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": null,
+    "valor_fomento": "R$ 1.123.200,00",
+    "elegibilidade": [],
+    "modalidades": [
+      "Inovação e Empreendedorismo",
+      "Bolsa de Pesquisa / DTI"
+    ],
+    "abrangencia": "estadual",
+    "anexos": [
+      {
+        "titulo": "EDITAL",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/11/Edital-no-14-2026-Bolsas-DTI-SEMAC.pdf",
+        "tipo": "edital"
+      }
+    ],
+    "pdf_extraido": false,
+    "salario": null,
+    "vagas": null
+  },
+  {
+    "id": "08b9b5fb6396902d",
+    "titulo": "EDITAL FAPITEC/SE Nº 01/2025 – SELEÇÃO E CREDENCIAMENTO DE CONSULTORIA ESPECIALIZADA AD HOC PARA ANÁLISE TÉCNICO-CIENTÍFICA DE PROPOSTAS DE PESQUISA E DESENVOLVIMENTO",
+    "descricao": "EDITAL FAPITEC/SE Nº 01/2025 – SELEÇÃO E CREDENCIAMENTO DE CONSULTORIA ESPECIALIZADA AD HOC PARA ANÁLISE TÉCNICO-CIENTÍFICA DE PROPOSTAS DE PESQUISA E DESENVOLVIMENTO 1. DO OBJETO O presente edital tem por objeto normatizar o processo de credenciamento de cons...",
+    "link": "https://fapitec.se.gov.br/editais-abertos/edital-fapitec-se-no-01-2025-selecao-e-credenciamento-de-consultoriaespecializada-ad-hoc-para-analise-tecnico-cientifica-de-propostas-depesquisa-e-desenvolvimento/",
+    "uf": "SE",
+    "categorias": [
+      "inovacao",
+      "pesquisa"
+    ],
+    "tipo": "fomento",
+    "subtipo": "edital",
+    "fonte": "FAPITEC",
+    "orgao": "Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE)",
+    "status": "aberto",
+    "numero_edital": "01/2025",
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": null,
+    "valor_fomento": null,
+    "elegibilidade": [
+      "Mestres / Mestrandos",
+      "Pesquisadores (ICT)",
+      "Startups / Empreendedores"
+    ],
+    "modalidades": [
+      "Inovação e Empreendedorismo",
+      "Auxílio à Pesquisa"
+    ],
+    "abrangencia": "estadual",
+    "anexos": [
+      {
+        "titulo": "Edital PDF",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2025/09/edital-01.2025-credenciamento.pdf",
+        "tipo": "edital"
+      },
+      {
+        "titulo": "EDITAL",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/05/edital-01.2025-credenciamento.att_.pdf",
+        "tipo": "edital"
+      },
+      {
+        "titulo": "ANEXO III – TERMO DE REFERÊNCIA",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2025/09/ANEXO-III-–-TERMO-DE-REFERENCIA-EDITAL-DE-CREDENCIAMENTO-N.-01.2025.pdf",
+        "tipo": "formulario"
+      },
+      {
+        "titulo": "ANEXO IV – MINUTA DO TERMO DE CONTRATO",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2025/09/ANEXO-IV-MINUTA-DO-TERMO-DE-CONTRATO.pdf",
+        "tipo": "formulario"
+      },
+      {
+        "titulo": "1º TERMO DE APOSTILAMENTO",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/03/1o-Termo-de-Apostilamento.pdf",
+        "tipo": "anexo"
+      },
+      {
+        "titulo": "2º TERMO DE APOSTILAMENTO",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/08/2o-TERMO-DE-APOSTILAMENTO.pdf",
+        "tipo": "anexo"
+      }
+    ],
+    "pdf_extraido": false,
+    "salario": null,
+    "vagas": null
+  },
+  {
     "id": "29e4f345b0c5ecd4",
     "titulo": "CHAMADA TRANSNACIONAL CONJUNTA FOREST 2026 – FOREST PATHWAYS - DIRETRIZES ESPECÍFICAS DA FAPESQ-PB",
     "descricao": "CHAMADA TRANSNACIONAL CONJUNTA FOREST 2026 – FOREST PATHWAYS - DIRETRIZES ESPECÍFICAS DA FAPESQ-PB",
@@ -4017,50 +4020,6 @@
     "vagas": null
   },
   {
-    "id": "7dfc839772a9f6b1",
-    "titulo": "EDITAL FAPITEC/SE/SEAD Nº 13/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI)",
-    "descricao": "EDITAL FAPITEC/SE/SEAD Nº 13/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI) Projeto Saúde e Bem-Estar do Servidor (SABES/SEAD) 1. OBJETIVO 1.1. O edital tem por objetivo selecionar recursos humanos qual...",
-    "link": "https://fapitec.se.gov.br/editais-em-andamento/edital-fapitec-se-sead-no-13-2026-programa-de-apoio-a-pesquisa-e-desenvolvimento-tecnologico-em-instituicoes-estaduais-bolsas-dti/",
-    "uf": "SE",
-    "categorias": [
-      "bolsas",
-      "inovacao",
-      "pesquisa",
-      "saude"
-    ],
-    "tipo": "fomento",
-    "subtipo": "edital",
-    "fonte": "FAPITEC",
-    "orgao": "Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE)",
-    "status": "vigente",
-    "numero_edital": "13/2026",
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-12-04",
-    "valor_fomento": "R$ 895.200,00",
-    "elegibilidade": [],
-    "modalidades": [
-      "Inovação e Empreendedorismo",
-      "Bolsa de Pesquisa / DTI"
-    ],
-    "abrangencia": "estadual",
-    "anexos": [
-      {
-        "titulo": "EDITAL",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/10/Ed.-13-2026-Bolsas-DTI-SABES-SEAD.pdf",
-        "tipo": "edital"
-      },
-      {
-        "titulo": "PROPOSTAS HABILITADAS",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/11/Lista-Propostas-Habilitadas-3.pdf",
-        "tipo": "anexo"
-      }
-    ],
-    "pdf_extraido": true,
-    "salario": null,
-    "vagas": null
-  },
-  {
     "id": "8e71622480adde43",
     "titulo": "Fapesb vence prêmio nacional e se destaca entre as fundações de amparo à pesquisa do Brasil",
     "descricao": "Fundação de Amparo à Pesquisa do Estado da Bahia conquista o prestigiado Prêmio Confap concorrendo com organizações de todo o país A Fundação de Amparo à Pesquisa do Estado da Bahia (Fapesb) conquistou o primeiro lugar no “Prêmio Confap de Boas Práticas em Fom...",
@@ -4098,60 +4057,6 @@
     "vagas": null
   },
   {
-    "id": "5a6a60ecbf00a523",
-    "titulo": "EDITAL FAPITEC/SE/FUNTEC Nº 11/2026 – PROGRAMA DE APOIO ÀS EMPRESAS JUNIORES",
-    "descricao": "EDITAL FAPITEC/SE/FUNTEC Nº 11/2026 – PROGRAMA DE APOIO ÀS EMPRESAS JUNIORES 1. OBJETIVO O Edital tem por objetivo selecionar projetos inovadores apresentados por Empresas Juniores Federadas, sediadas no Estado de Sergipe, destinados ao desenvolvimento e à imp...",
-    "link": "https://fapitec.se.gov.br/editais-em-andamento/edital-fapitec-se-funtec-no-11-2026-programa-de-apoio-as-empresas-juniores/",
-    "uf": "SE",
-    "categorias": [
-      "inovacao",
-      "pesquisa"
-    ],
-    "tipo": "fomento",
-    "subtipo": "edital",
-    "fonte": "FAPITEC",
-    "orgao": "Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE)",
-    "status": "vigente",
-    "numero_edital": "11/2026",
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-18",
-    "valor_fomento": "R$ 200.000,00",
-    "elegibilidade": [
-      "Startups / Empreendedores",
-      "Docentes / Professores"
-    ],
-    "modalidades": [
-      "Inovação e Empreendedorismo"
-    ],
-    "abrangencia": "estadual",
-    "anexos": [
-      {
-        "titulo": "EDITAL",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/08/Edital-no-11-2026-Programa-de-Apoio-as-Empresas-Juniores.pdf",
-        "tipo": "edital"
-      },
-      {
-        "titulo": "PROPOSTAS HABILITADAS",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/09/Lista-das-propostas-habilitadas.pdf",
-        "tipo": "anexo"
-      },
-      {
-        "titulo": "RESULTADO PRELIMINAR",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/10/RESULTADO-PRELIMINAR-ED.-11.2026-ASSINADO.pdf",
-        "tipo": "resultado"
-      },
-      {
-        "titulo": "RESULTADO FINAL",
-        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/11/RESULTADO-FINAL-ED.-11.2026-EMPRESAS-JUNIORES.pdf",
-        "tipo": "resultado"
-      }
-    ],
-    "pdf_extraido": true,
-    "salario": null,
-    "vagas": null
-  },
-  {
     "id": "48c813ae9a373fc5",
     "titulo": "EDITAL FAPITEC/SE/FUNTEC Nº 12/2026 – Inovathon SE: Do Código ao Produto",
     "descricao": "EDITAL FAPITEC/SE/FUNTEC Nº 12/2026 – Inovathon SE: Do Código ao Produto 1. OBJETIVO O objetivo do “Inovathon SE: Do Código ao Produto” é promover uma competição multidisciplinar (maratona tecnológica) de desenvolvimento e prototipagem de soluções tecnológicas...",
@@ -4168,12 +4073,11 @@
     "numero_edital": "12/2026",
     "data_publicacao": null,
     "data_atualizacao": null,
-    "prazo_submissao": "2026-10-09",
-    "valor_fomento": "R$ 368.000,00",
+    "prazo_submissao": "2026-10-29",
+    "valor_fomento": null,
     "elegibilidade": [
       "Graduandos / IC",
-      "Startups / Empreendedores",
-      "Mestres / Mestrandos"
+      "Startups / Empreendedores"
     ],
     "modalidades": [],
     "abrangencia": "estadual",
@@ -4204,7 +4108,7 @@
         "tipo": "resultado"
       }
     ],
-    "pdf_extraido": true,
+    "pdf_extraido": false,
     "salario": null,
     "vagas": null
   },
@@ -5495,6 +5399,50 @@
     "vagas": null
   },
   {
+    "id": "7dfc839772a9f6b1",
+    "titulo": "EDITAL FAPITEC/SE/SEAD Nº 13/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI)",
+    "descricao": "EDITAL FAPITEC/SE/SEAD Nº 13/2026 – PROGRAMA DE APOIO À PESQUISA E DESENVOLVIMENTO TECNOLÓGICO EM INSTITUIÇÕES ESTADUAIS (BOLSAS DTI) Projeto Saúde e Bem-Estar do Servidor (SABES/SEAD) 1. OBJETIVO 1.1. O edital tem por objetivo selecionar recursos humanos qual...",
+    "link": "https://fapitec.se.gov.br/editais-em-andamento/edital-fapitec-se-sead-no-13-2026-programa-de-apoio-a-pesquisa-e-desenvolvimento-tecnologico-em-instituicoes-estaduais-bolsas-dti/",
+    "uf": "SE",
+    "categorias": [
+      "bolsas",
+      "inovacao",
+      "pesquisa",
+      "saude"
+    ],
+    "tipo": "fomento",
+    "subtipo": "edital",
+    "fonte": "FAPITEC",
+    "orgao": "Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE)",
+    "status": "vigente",
+    "numero_edital": "13/2026",
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": null,
+    "valor_fomento": "R$ 895.200,00",
+    "elegibilidade": [],
+    "modalidades": [
+      "Inovação e Empreendedorismo",
+      "Bolsa de Pesquisa / DTI"
+    ],
+    "abrangencia": "estadual",
+    "anexos": [
+      {
+        "titulo": "EDITAL",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/10/Ed.-13-2026-Bolsas-DTI-SABES-SEAD.pdf",
+        "tipo": "edital"
+      },
+      {
+        "titulo": "PROPOSTAS HABILITADAS",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/11/Lista-Propostas-Habilitadas-3.pdf",
+        "tipo": "anexo"
+      }
+    ],
+    "pdf_extraido": false,
+    "salario": null,
+    "vagas": null
+  },
+  {
     "id": "2ffa0a22272bda98",
     "titulo": "EDITAL FAPITEC/SE/FUNTEC/SEAD Nº 04/2026 – PROGRAMA DE RESIDÊNCIA EM INOVAÇÃO NO SETOR PÚBLICO DO ESTADO DE SERGIPE (SEAD)",
     "descricao": "EDITAL FAPITEC/SE/FUNTEC/SEAD Nº 04/2026 – PROGRAMA DE RESIDÊNCIA EM INOVAÇÃO NO SETOR PÚBLICO DO ESTADO DE SERGIPE (SEAD) 1. OBJETIVOS 1.1. Selecionar recursos humanos qualificados e com experiência comprovada em Pesquisa, Desenvolvimento e Inovação – PD&I pa...",
@@ -5538,6 +5486,59 @@
       {
         "titulo": "RESULTADO FINAL",
         "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/05/RESULTADO-FINAL-04-2026.pdf",
+        "tipo": "resultado"
+      }
+    ],
+    "pdf_extraido": false,
+    "salario": null,
+    "vagas": null
+  },
+  {
+    "id": "5a6a60ecbf00a523",
+    "titulo": "EDITAL FAPITEC/SE/FUNTEC Nº 11/2026 – PROGRAMA DE APOIO ÀS EMPRESAS JUNIORES",
+    "descricao": "EDITAL FAPITEC/SE/FUNTEC Nº 11/2026 – PROGRAMA DE APOIO ÀS EMPRESAS JUNIORES 1. OBJETIVO O Edital tem por objetivo selecionar projetos inovadores apresentados por Empresas Juniores Federadas, sediadas no Estado de Sergipe, destinados ao desenvolvimento e à imp...",
+    "link": "https://fapitec.se.gov.br/editais-em-andamento/edital-fapitec-se-funtec-no-11-2026-programa-de-apoio-as-empresas-juniores/",
+    "uf": "SE",
+    "categorias": [
+      "inovacao",
+      "pesquisa"
+    ],
+    "tipo": "fomento",
+    "subtipo": "edital",
+    "fonte": "FAPITEC",
+    "orgao": "Fundação de Apoio à Pesquisa e à Inovação Tecnológica do Estado de Sergipe (FAPITEC/SE)",
+    "status": "vigente",
+    "numero_edital": "11/2026",
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": null,
+    "valor_fomento": null,
+    "elegibilidade": [
+      "Startups / Empreendedores"
+    ],
+    "modalidades": [
+      "Inovação e Empreendedorismo"
+    ],
+    "abrangencia": "estadual",
+    "anexos": [
+      {
+        "titulo": "EDITAL",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/08/Edital-no-11-2026-Programa-de-Apoio-as-Empresas-Juniores.pdf",
+        "tipo": "edital"
+      },
+      {
+        "titulo": "PROPOSTAS HABILITADAS",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/09/Lista-das-propostas-habilitadas.pdf",
+        "tipo": "anexo"
+      },
+      {
+        "titulo": "RESULTADO PRELIMINAR",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/10/RESULTADO-PRELIMINAR-ED.-11.2026-ASSINADO.pdf",
+        "tipo": "resultado"
+      },
+      {
+        "titulo": "RESULTADO FINAL",
+        "url": "https://fapitec.se.gov.br/wp-content/uploads/2026/11/RESULTADO-FINAL-ED.-11.2026-EMPRESAS-JUNIORES.pdf",
         "tipo": "resultado"
       }
     ],
@@ -6728,6 +6729,33 @@
     "vagas": "1"
   },
   {
+    "id": "010b1ab8bc9a7d4a",
+    "titulo": "UFABC - Fundação Universidade Federal do ABC",
+    "descricao": "SP 79 vagas até R$ 13.753,96 Professor assistente Superior 28/01/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/ufabc-sp-abre-concurso-publico-para-professores",
+    "uf": "SP",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "UFABC - Fundação Universidade Federal do ABC",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2027-01-28",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 13.753,96",
+    "vagas": "79"
+  },
+  {
     "id": "12764e9ee91d4427",
     "titulo": "IFC - Instituto Federal Catarinense",
     "descricao": "SC 1 vaga até R$ 8.340,33 Professor substituto Superior 15 a 27/01/2027",
@@ -6807,6 +6835,33 @@
     "pdf_extraido": false,
     "salario": "R$ 16.994,01",
     "vagas": "1"
+  },
+  {
+    "id": "1c76a55ea20c2037",
+    "titulo": "IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
+    "descricao": "MG 3 vagas até R$ 8.340,33 Professor Visitante Superior 22/01/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica",
+    "uf": "MG",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2027-01-22",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 8.340,33",
+    "vagas": "3"
   },
   {
     "id": "5cd2bfa44574f94e",
@@ -6944,6 +6999,33 @@
     "vagas": "33"
   },
   {
+    "id": "107f2950b5553e7c",
+    "titulo": "Unesp - Universidade Estadual Paulista Júlio de Mesquita Filho",
+    "descricao": "SP 1 vaga até R$ 25.261,98 Professor titular Superior 14/01/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/unesp-sp-concurso-publico-oferece-vaga-para-professor-titular-com-salario-de-25261",
+    "uf": "SP",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Unesp - Universidade Estadual Paulista Júlio de Mesquita Filho",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2027-01-14",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 25.261,98",
+    "vagas": "1"
+  },
+  {
     "id": "5dafd03c442a5d45",
     "titulo": "Câmara de São José do Alegre",
     "descricao": "MG 1 vaga até R$ 3.131,31 Controlador Interno Superior 09 a 14/01/2027",
@@ -6968,6 +7050,33 @@
     "anexos": [],
     "pdf_extraido": false,
     "salario": "R$ 3.131,31",
+    "vagas": "1"
+  },
+  {
+    "id": "6d94ca359baa341f",
+    "titulo": "Unicamp - Universidade Estadual de Campinas",
+    "descricao": "SP 1 vaga até R$ 16.994,31 Professor Doutor Superior 13/01/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/unicamp-sp-abre-concurso-publico-para-professor-doutor-com-salario-de-ate-16994",
+    "uf": "SP",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Unicamp - Universidade Estadual de Campinas",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2027-01-13",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 16.994,31",
     "vagas": "1"
   },
   {
@@ -7647,6 +7756,33 @@
     "vagas": "12"
   },
   {
+    "id": "af9b13b626955cf4",
+    "titulo": "DPE - Defensoria Pública do Estado do Amazonas",
+    "descricao": "AM 5 vagas até R$ 8.006,38 Vários Cargos Médio / Técnico / Superior 04/01/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/dpe-am-abre-concurso-publico-com-salarios-de-ate-8006",
+    "uf": "AM",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "DPE - Defensoria Pública do Estado do Amazonas",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2027-01-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 8.006,38",
+    "vagas": "5"
+  },
+  {
     "id": "341a942189de5d9e",
     "titulo": "Prefeitura da Estância Turística de Brotas",
     "descricao": "SP 1 vaga até R$ 2.614,88 Guarda Civil Municipal Ensino Médio 01/01/2027",
@@ -7672,6 +7808,33 @@
     "pdf_extraido": false,
     "salario": "R$ 2.614,88",
     "vagas": "1"
+  },
+  {
+    "id": "f2be64139a3ae396",
+    "titulo": "Prefeitura de Ponte Serrada",
+    "descricao": "SC Vagas até R$ 20.142,18 Vários Cargos Fundamental / Médio / Técnico / Superior 31/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-serrada-sc-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-20142",
+    "uf": "SC",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Ponte Serrada",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-31",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 20.142,18",
+    "vagas": "CR"
   },
   {
     "id": "a781f10a15ab0e75",
@@ -7703,7 +7866,7 @@
   {
     "id": "87c8e3e4b09c3b1f",
     "titulo": "Prefeitura de Tocos do Moji",
-    "descricao": "MG 1 vaga até R$ 3.242,00 Agente Comunitário de Saúde Ensino Médio 30/11 a 30/12/2026",
+    "descricao": "MG 1 vaga até R$ 3.242,00 Agente Comunitário de Saúde Ensino Médio 30/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tocos-do-moji-mg-retifica-edital-de-processo-seletivo-para-agente-comunitario-de-saude",
     "uf": "MG",
     "categorias": [
@@ -7730,7 +7893,7 @@
   {
     "id": "1bdb5977d90a7239",
     "titulo": "Prefeitura de São Romão",
-    "descricao": "MG Cadastro de Reserva até R$ 3.242,00 Agente Comunitário de Saúde, Agente de Combate às Endemias Ensino Médio 30/11 a 30/12/2026",
+    "descricao": "MG Cadastro de Reserva até R$ 3.242,00 Agente Comunitário de Saúde, Agente de Combate às Endemias Ensino Médio 30/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-romao-mg-abre-selecao-para-agentes-de-saude-e-agentes-de-combate-as-endemias",
     "uf": "MG",
     "categorias": [
@@ -7836,6 +7999,33 @@
     "vagas": "CR"
   },
   {
+    "id": "ed3cc1308d580500",
+    "titulo": "Prefeitura de Piratini",
+    "descricao": "RS 115 vagas até R$ 7.462,95 Vários Cargos Fundamental / Médio / Técnico / Superior Reabertura de 14 a 29/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piratini-rs-abre-concurso-publico-com-remuneracoes-de-ate-7462",
+    "uf": "RS",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Piratini",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-29",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 7.462,95",
+    "vagas": "115"
+  },
+  {
     "id": "daa9ebe78c47e65a",
     "titulo": "FMS-SL - Fundação Municipal de Saúde de São Leopoldo",
     "descricao": "RS 23 vagas até R$ 19.574,72 Vários Cargos Médio / Técnico / Superior 29/12/2026",
@@ -7865,7 +8055,7 @@
   {
     "id": "1551aef84d4ea140",
     "titulo": "Câmara de Lajinha",
-    "descricao": "MG 1 vaga até R$ 3.800,00 Controlador Interno Superior 30/11 a 29/12/2026",
+    "descricao": "MG 1 vaga até R$ 3.800,00 Controlador Interno Superior 29/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/camara-de-lajinha-mg-abre-concurso-publico-para-o-cargo-de-controlador-interno",
     "uf": "MG",
     "categorias": [
@@ -7892,7 +8082,7 @@
   {
     "id": "8baa42930a1a2715",
     "titulo": "CRO/PR - Conselho Regional de Odontologia do Paraná",
-    "descricao": "PR 12 vagas até R$ 14.318,45 Vários Cargos Médio / Superior 30/11 a 29/12/2026",
+    "descricao": "PR 12 vagas até R$ 14.318,45 Vários Cargos Médio / Superior 29/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318",
     "uf": "PR",
     "categorias": [
@@ -7946,7 +8136,7 @@
   {
     "id": "6163b07d7f2783fd",
     "titulo": "SAAE - Serviço Autônomo de Água e Esgoto de Santa Fé do Araguaia",
-    "descricao": "TO 9 vagas até R$ 3.000,00 Vários Cargos Fundamental / Superior 30/11 a 28/12/2026",
+    "descricao": "TO 9 vagas até R$ 3.000,00 Vários Cargos Fundamental / Superior 28/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-fe-do-araguaia-to-abre-concurso-para-o-saae",
     "uf": "TO",
     "categorias": [
@@ -8268,6 +8458,60 @@
     "vagas": "20"
   },
   {
+    "id": "41310507a29aedc4",
+    "titulo": "Fundhas - Fundação Hélio Augusto de Souza",
+    "descricao": "SP 20 vagas até R$ 5.007,08 Educador(a) Social, Orientador(a), Professor(a) Médio / Técnico / Superior 28/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-para-niveis-medio-tecnico-e-superior",
+    "uf": "SP",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Fundhas - Fundação Hélio Augusto de Souza",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-28",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.007,08",
+    "vagas": "20"
+  },
+  {
+    "id": "c47e45bd275ff04c",
+    "titulo": "Fundhas - Fundação Hélio Augusto de Souza",
+    "descricao": "SP 20 vagas até R$ 5.007,08 Educador(a) Social, Orientador(a), Professor(a) Médio / Técnico / Superior 28/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-publico-com-20-vagas-e-cadastro-reserva-em-diversas-areas-de-atuacao",
+    "uf": "SP",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Fundhas - Fundação Hélio Augusto de Souza",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-28",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.007,08",
+    "vagas": "20"
+  },
+  {
     "id": "99e33f7d75e8b837",
     "titulo": "Câmara de Santa Rita do Sapucaí",
     "descricao": "MG 12 vagas até R$ 4.842,55 Vários Cargos Fundamental / Médio / Superior 28/12/2026 a 26/01/2027",
@@ -8324,7 +8568,7 @@
   {
     "id": "cacb5dd720fac1af",
     "titulo": "Câmara de Nova Módica",
-    "descricao": "MG 1 vaga até R$ 4.200,00 Ouvidor da Câmara Municipal Superior 30/11 a 28/12/2026",
+    "descricao": "MG 1 vaga até R$ 4.200,00 Ouvidor da Câmara Municipal Superior 28/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/camara-de-nova-modica-mg-abre-concurso-publico-para-ouvidor",
     "uf": "MG",
     "categorias": [
@@ -8484,10 +8728,10 @@
     "vagas": "126"
   },
   {
-    "id": "54e9dc6732ef366a",
+    "id": "d1aacb81bc544974",
     "titulo": "Prefeitura de Itupeva",
-    "descricao": "SP 72 vagas até R$ 13.289,01 Vários Cargos Fundamental / Médio / Superior 30/11 a 27/12/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-salarios-de-ate-13289",
+    "descricao": "SP 72 vagas até R$ 13.289,01 Vários Cargos Fundamental / Médio / Superior 27/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-72-vagas-e-salarios-de-ate-13-mil",
     "uf": "SP",
     "categorias": [
       "geral"
@@ -8513,7 +8757,7 @@
   {
     "id": "635b681628638a09",
     "titulo": "Prefeitura de Itupeva",
-    "descricao": "SP 7 vagas até R$ 5.009,64 Agente de Infraestrutura Fundamental / Médio 30/11 a 27/12/2026",
+    "descricao": "SP 7 vagas até R$ 5.009,64 Agente de Infraestrutura Fundamental / Médio 27/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itupeva-sp-abre-concurso-com-7-vagas-e-salarios-de-ate-5009",
     "uf": "SP",
     "categorias": [
@@ -8698,6 +8942,33 @@
     "pdf_extraido": false,
     "salario": "R$ 3.348,51",
     "vagas": "CR"
+  },
+  {
+    "id": "516dffcbac006ec0",
+    "titulo": "Prefeitura de Porto Esperidião",
+    "descricao": "MT 72 vagas até R$ 4.008,25 Vários Cargos Fundamental / Médio / Superior 16 a 24/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-porto-esperidiao-mt-abre-processo-seletivo-com-72-vagas-e-salarios-de-ate-4008",
+    "uf": "MT",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Porto Esperidião",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-24",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 4.008,25",
+    "vagas": "72"
   },
   {
     "id": "581f6309e63f1f9a",
@@ -9108,7 +9379,7 @@
   {
     "id": "bb6189a9b2086688",
     "titulo": "UFMT - Universidade Federal de Mato Grosso",
-    "descricao": "MT 4 vagas até R$ 14.288,85 Professor Superior 30/11 a 22/12/2026",
+    "descricao": "MT 4 vagas até R$ 14.288,85 Professor Superior 22/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/ufmt-mt-abre-concurso-publico-para-professores-do-magisterio-superior",
     "uf": "MT",
     "categorias": [
@@ -9131,6 +9402,33 @@
     "pdf_extraido": false,
     "salario": "R$ 14.288,85",
     "vagas": "4"
+  },
+  {
+    "id": "1a660d49aded7356",
+    "titulo": "UERJ - Universidade do Estado do Rio de Janeiro",
+    "descricao": "RJ Cadastro de reserva Professor Substituto Superior 07 a 22/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/uerj-rj-abre-processo-seletivo-para-professor-substituto-em-ciencias-exatas-e-engenharia",
+    "uf": "RJ",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "UERJ - Universidade do Estado do Rio de Janeiro",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-22",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "Não informado",
+    "vagas": "CR"
   },
   {
     "id": "38c2486cef88a77c",
@@ -9162,7 +9460,7 @@
   {
     "id": "9978ab461c3d9433",
     "titulo": "Prefeitura de Tio Hugo",
-    "descricao": "RS 1 vaga até R$ 5.573,07 Tesoureiro Superior 30/11 a 22/12/2026",
+    "descricao": "RS 1 vaga até R$ 5.573,07 Tesoureiro Superior 22/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tio-hugo-rs-abre-concurso-publico-para-o-cargo-de-tesoureiro",
     "uf": "RS",
     "categorias": [
@@ -9592,6 +9890,33 @@
     "vagas": "13"
   },
   {
+    "id": "85db55685be123a4",
+    "titulo": "Prefeitura de Santa Cruz de Monte Castelo",
+    "descricao": "PR Vagas até R$ 5.643,69 Professor Temporário Superior 10 a 21/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-cruz-de-monte-castelo-pr-abre-selecao-para-professores-com-salarios-de-ate-5643",
+    "uf": "PR",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Santa Cruz de Monte Castelo",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-21",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.643,69",
+    "vagas": "CR"
+  },
+  {
     "id": "881994a72bda6c0c",
     "titulo": "Prefeitura de Paraguaçu",
     "descricao": "MG 100 vagas até R$ 20.128,27 Vários Cargos Fundamental / Médio / Técnico / Superior 21/12/2026 a 19/01/2027",
@@ -9675,7 +10000,7 @@
   {
     "id": "873ffaabaec84171",
     "titulo": "Prefeitura de Catiguá",
-    "descricao": "SP 36 vagas até R$ 14.750,00 Vários Cargos Fundamental / Médio / Técnico / Superior 30/11 a 21/12/2026",
+    "descricao": "SP 36 vagas até R$ 14.750,00 Vários Cargos Fundamental / Médio / Técnico / Superior 21/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-catigua-sp-abre-concurso-publico-com-salarios-de-ate-14750",
     "uf": "SP",
     "categorias": [
@@ -9756,7 +10081,7 @@
   {
     "id": "5fa94497263bfe69",
     "titulo": "Prefeitura de Adolfo",
-    "descricao": "SP 1 vaga até R$ 5.710,25 Contador Superior 30/11 a 21/12/2026",
+    "descricao": "SP 1 vaga até R$ 5.710,25 Contador Superior 21/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-adolfo-sp-abre-concurso-publico-para-o-cargo-de-contador",
     "uf": "SP",
     "categorias": [
@@ -9833,6 +10158,33 @@
     "pdf_extraido": false,
     "salario": "R$ 5.215,39",
     "vagas": "30"
+  },
+  {
+    "id": "71d4f774a607ca25",
+    "titulo": "Câmara de Quatro Barras",
+    "descricao": "PR 17 vagas até R$ 5.403,69 Vários Cargos Médio / Superior Reaberto até 21/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/camara-de-quatro-barras-pr-abre-concurso-publico-para-diversos-cargos-com-salarios-de-ate-5403",
+    "uf": "PR",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Câmara de Quatro Barras",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-21",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.403,69",
+    "vagas": "17"
   },
   {
     "id": "540bddef834f2913",
@@ -10161,7 +10513,7 @@
   {
     "id": "b4fecf11359115df",
     "titulo": "Prefeitura de Taiaçu",
-    "descricao": "SP 1 vaga até R$ 5.130,63 Vários Cargos Superior 30/11 a 18/12/2026",
+    "descricao": "SP 1 vaga até R$ 5.130,63 Vários Cargos Superior 18/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-taiacu-sp-abre-concurso-publico-com-salarios-de-5130-na-area-da-educacao",
     "uf": "SP",
     "categorias": [
@@ -10377,7 +10729,7 @@
   {
     "id": "e3c21edeaad9d213",
     "titulo": "IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
-    "descricao": "MG 1 vaga até R$ 8.340,33 Professor Visitante Superior 30/11 a 18/12/2026",
+    "descricao": "MG 1 vaga até R$ 8.340,33 Professor Visitante Superior 18/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-processo-seletivo-para-professor-visitante-com-remuneracao-de-ate-8340",
     "uf": "MG",
     "categorias": [
@@ -10834,9 +11186,36 @@
     "vagas": "14"
   },
   {
+    "id": "3085f623b770facd",
+    "titulo": "Prefeitura de Senador Pompeu",
+    "descricao": "CE Vagas até R$ 1.764,00 Vários Cargos Fundamental / Médio / Técnico 16/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-senador-pompeu-ce-abre-selecao-para-cargos-na-area-da-educacao",
+    "uf": "CE",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Senador Pompeu",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-16",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 1.764,00",
+    "vagas": "CR"
+  },
+  {
     "id": "191aea50de965a5e",
     "titulo": "Prefeitura de Rio Claro",
-    "descricao": "RJ Vagas até R$ 3.170,03 Vários Cargos Médio / Técnico / Superior 30/11 a 16/12/2026",
+    "descricao": "RJ Vagas até R$ 3.170,03 Vários Cargos Médio / Técnico / Superior 16/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-claro-rj-abre-processo-seletivo-para-diversos-niveis-com-salarios-de-ate-3170",
     "uf": "RJ",
     "categorias": [
@@ -11187,7 +11566,7 @@
   {
     "id": "e3415941f762ef6c",
     "titulo": "Unesp - Instituto de Geociências e Ciências Exatas da Universidade Estadual Paulista",
-    "descricao": "SP 1 vaga até R$ 3.511,90 Professor Substituto Superior 30/11 a 15/12/2026",
+    "descricao": "SP 1 vaga até R$ 3.511,90 Professor Substituto Superior 15/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-substituto-de-geociencias-em-rio-claro",
     "uf": "SP",
     "categorias": [
@@ -11376,7 +11755,7 @@
   {
     "id": "5a3d16490d88dc54",
     "titulo": "Prefeitura de Vargem Grande do Sul",
-    "descricao": "SP 2 vagas até R$ 10.788,32 Vários Cargos Médio / Superior 30/11 a 15/12/2026",
+    "descricao": "SP 2 vagas até R$ 10.788,32 Vários Cargos Médio / Superior 15/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vargem-grande-do-sul-sp-abre-concurso-publico-com-salarios-de-ate-10788",
     "uf": "SP",
     "categorias": [
@@ -11399,6 +11778,33 @@
     "pdf_extraido": false,
     "salario": "R$ 10.788,32",
     "vagas": "2"
+  },
+  {
+    "id": "25dcc3163c24eab2",
+    "titulo": "Prefeitura de São José da Boa Vista",
+    "descricao": "PR 13 vagas até R$ 1.624,62 Operário Fundamental 15/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-jose-da-boa-vista-pr-abre-processo-seletivo-para-operarios-com-salario-de-1624",
+    "uf": "PR",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de São José da Boa Vista",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-15",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 1.624,62",
+    "vagas": "13"
   },
   {
     "id": "1ecf3f64ae91a620",
@@ -11644,6 +12050,33 @@
     "vagas": "3"
   },
   {
+    "id": "e067b467a508739b",
+    "titulo": "URBAM - Urbanizadora Municipal S.A.",
+    "descricao": "SP 10 vagas até R$ 4.488,80 Vários Cargos Fundamental / Médio / Superior 01 a 14/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/urbam-de-sao-jose-dos-campos-sp-reabre-inscricoes-para-novos-concursos-publicos",
+    "uf": "SP",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "URBAM - Urbanizadora Municipal S.A.",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-14",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 4.488,80",
+    "vagas": "10"
+  },
+  {
     "id": "4bf42ca62833adf3",
     "titulo": "UNESP - Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
     "descricao": "SP 1 vaga até R$ 25.261,98 Professor Titular Superior 14/12/2026",
@@ -11700,7 +12133,7 @@
   {
     "id": "e966c4a0d336b86a",
     "titulo": "Unesp - Universidade Estadual Paulista",
-    "descricao": "SP 2 vagas até R$ 3.511,90 Professor substituto Superior 30/11 a 14/12/2026",
+    "descricao": "SP 2 vagas até R$ 3.511,90 Professor substituto Superior 14/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concursos-para-professor-substituto-em-aracatuba",
     "uf": "SP",
     "categorias": [
@@ -11727,7 +12160,7 @@
   {
     "id": "c2993ad66c98a042",
     "titulo": "Unesp - Universidade Estadual Paulista",
-    "descricao": "SP 2 vagas até R$ 3.511,90 Professor Substituto Superior 30/11 a 14/12/2026",
+    "descricao": "SP 2 vagas até R$ 3.511,90 Professor Substituto Superior 14/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/unesp-ilha-solteira-sp-abre-concursos-para-professor-substituto-com-salarios-e-beneficios-atrativos",
     "uf": "SP",
     "categorias": [
@@ -11754,7 +12187,7 @@
   {
     "id": "bfeee9830004feb2",
     "titulo": "Unesp - Universidade Estadual Paulista",
-    "descricao": "SP 1 vaga até R$ 3.511,90 Professor Substituto Superior 30/11 a 14/12/2026",
+    "descricao": "SP 1 vaga até R$ 3.511,90 Professor Substituto Superior 14/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/faculdade-de-medicina-da-unesp-sp-abre-concurso-para-professor-substituto-em-botucatu",
     "uf": "SP",
     "categorias": [
@@ -11781,7 +12214,7 @@
   {
     "id": "4b41e95934dcee2a",
     "titulo": "Unesp - Universidade Estadual Paulista",
-    "descricao": "SP 2 vagas até R$ 3.511,90 Professor substituto Superior 30/11 a 14/12/2026",
+    "descricao": "SP 2 vagas até R$ 3.511,90 Professor substituto Superior 14/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/unesp-bauru-sp-abre-vagas-para-professor-substituto-em-arquitetura-e-urbanismo",
     "uf": "SP",
     "categorias": [
@@ -11808,7 +12241,7 @@
   {
     "id": "9f4a341ca85036f7",
     "titulo": "Unesp - Universidade Estadual Paulista",
-    "descricao": "SP 2 vagas até R$ 5.346,01 Professor Substituto Superior 30/11 a 14/12/2026",
+    "descricao": "SP 2 vagas até R$ 5.346,01 Professor Substituto Superior 14/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-dois-novos-concursos-para-professores-substitutos-em-bauru",
     "uf": "SP",
     "categorias": [
@@ -11970,7 +12403,7 @@
   {
     "id": "d4df0d7c3eb556e1",
     "titulo": "Prefeitura de Nova Brasilândia",
-    "descricao": "MT 2 vagas até R$ 3.242,00 Agente Comunitário de Saúde, Agente de Combate às Endemias Fundamental 30/11 a 14/12/2026",
+    "descricao": "MT 2 vagas até R$ 3.242,00 Agente Comunitário de Saúde, Agente de Combate às Endemias Fundamental 14/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-brasilandia-mt-abre-selecao-para-agentes-de-saude-e-endemias",
     "uf": "MT",
     "categorias": [
@@ -11993,6 +12426,33 @@
     "pdf_extraido": false,
     "salario": "R$ 3.242,00",
     "vagas": "2"
+  },
+  {
+    "id": "4bdeb6dc6cf70aa5",
+    "titulo": "Prefeitura de Costa Rica",
+    "descricao": "MS 20 vagas até R$ 1.700,00 Guarda Civil Municipal Ensino Médio 14/12/2026 a 10/01/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-costa-rica-ms-abre-concurso-com-80-vagas-para-guarda-civil-municipal",
+    "uf": "MS",
+    "categorias": [
+      "seguranca"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Costa Rica",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-14",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 1.700,00",
+    "vagas": "20"
   },
   {
     "id": "8818180bfa78c186",
@@ -12078,7 +12538,7 @@
   {
     "id": "d26f99046fb7001a",
     "titulo": "Prefeitura de Ajuricaba",
-    "descricao": "RS Vagas até R$ 1.743,27 Servente Fundamental 30/11 a 14/12/2026",
+    "descricao": "RS Vagas até R$ 1.743,27 Servente Fundamental 14/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ajuricaba-rs-abre-processo-seletivo-para-servente",
     "uf": "RS",
     "categorias": [
@@ -12182,6 +12642,33 @@
     "pdf_extraido": false,
     "salario": "R$ 12.300,00",
     "vagas": "18"
+  },
+  {
+    "id": "084975d744b34543",
+    "titulo": "Câmara de Sertãozinho",
+    "descricao": "SP 2 vagas até R$ 15.664,17 Vários Cargos Fundamental / Médio / Técnico / Superior 14/12/2026 a 04/02/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/camara-de-sertaozinho-sp-abre-concurso-publico-com-salarios-de-ate-15664",
+    "uf": "SP",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Câmara de Sertãozinho",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-14",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 15.664,17",
+    "vagas": "2"
   },
   {
     "id": "740439768b1f6875",
@@ -12618,7 +13105,7 @@
   {
     "id": "7bf02ddb8703ee7e",
     "titulo": "Prefeitura de Siqueira Campos",
-    "descricao": "PR 4 vagas até R$ 5.130,62 Professor, Serviços Gerais Fundamental / Médio / Superior 30/11 a 11/12/2026",
+    "descricao": "PR 4 vagas até R$ 5.130,62 Professor, Serviços Gerais Fundamental / Médio / Superior 11/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-siqueira-campos-pr-abre-processo-seletivo-para-a-area-da-educacao",
     "uf": "PR",
     "categorias": [
@@ -12695,6 +13182,33 @@
     "pdf_extraido": false,
     "salario": "R$ 5.428,49",
     "vagas": "3"
+  },
+  {
+    "id": "552c229135bda9e3",
+    "titulo": "Prefeitura de Ourinhos",
+    "descricao": "SP 10 vagas até R$ 2.370,41 Professor Substituto I, Professor Substituto II Médio / Superior 11/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ourinhos-sp-abre-vagas-para-professor-substituto-e-cadastro-reserva",
+    "uf": "SP",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Ourinhos",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-11",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 2.370,41",
+    "vagas": "10"
   },
   {
     "id": "57091a3874618949",
@@ -12914,6 +13428,33 @@
     "vagas": "CR"
   },
   {
+    "id": "cc55e1d2d1a3d2ce",
+    "titulo": "AEDA - Autarquia Educacional do Araripe",
+    "descricao": "PE 51 vagas até R$ 1.907,40 Vários Cargos Fundamental / Médio / Superior 11/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/aeda-pe-abre-processo-seletivo-com-51-vagas-e-salarios-de-ate-1907",
+    "uf": "PE",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "AEDA - Autarquia Educacional do Araripe",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-11",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 1.907,40",
+    "vagas": "51"
+  },
+  {
     "id": "dd293e462736dbe0",
     "titulo": "UNIR - Fundação Universidade Federal de Rondônia",
     "descricao": "RO 5 vagas até R$ 5.633,78 Professor substituto Superior 03 a 10/12/2026",
@@ -13047,6 +13588,33 @@
     "pdf_extraido": false,
     "salario": "R$ 10.276,04",
     "vagas": "132"
+  },
+  {
+    "id": "8c403ae7021e9b0b",
+    "titulo": "Semusa - Secretaria Municipal de Saúde de Divinópolis",
+    "descricao": "MG Vagas até R$ 2.115,05 Técnico de Enfermagem Médio / Técnico 01 a 10/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-divinopolis-mg-abre-selecao-para-tecnico-de-enfermagem",
+    "uf": "MG",
+    "categorias": [
+      "saude"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Semusa - Secretaria Municipal de Saúde de Divinópolis",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-10",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 2.115,05",
+    "vagas": "CR"
   },
   {
     "id": "c88de4e3cd0791df",
@@ -13346,6 +13914,33 @@
     "vagas": "51"
   },
   {
+    "id": "4a60ddd33ff4907c",
+    "titulo": "Prefeitura de Igaraçu do Tietê",
+    "descricao": "SP 10 vagas até R$ 2.067,33 Vários Cargos Médio / Superior 02 a 10/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-igaracu-do-tiete-sp-abre-concurso-com-10-vagas-e-cadastro-reserva",
+    "uf": "SP",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Igaraçu do Tietê",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-10",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 2.067,33",
+    "vagas": "10"
+  },
+  {
     "id": "e2a3dc1f44614b65",
     "titulo": "Prefeitura de Cosmópolis",
     "descricao": "SP 1 vaga e cadastro de reserva até R$ 37,05 por hora Vários Cargos Superior 10/12/2026",
@@ -13371,6 +13966,33 @@
     "pdf_extraido": false,
     "salario": "R$ 37,05",
     "vagas": "1"
+  },
+  {
+    "id": "e035dd7d90f55b5f",
+    "titulo": "Prefeitura de Cordeiros",
+    "descricao": "BA 22 vagas até R$ 3.242,00 Agente Comunitário de Saúde Ensino Médio 10/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cordeiros-ba-abre-selecao-com-22-vagas-para-agentes-de-saude",
+    "uf": "BA",
+    "categorias": [
+      "saude"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Cordeiros",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-10",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 3.242,00",
+    "vagas": "22"
   },
   {
     "id": "fc4f78a598ec5396",
@@ -13425,6 +14047,33 @@
     "pdf_extraido": false,
     "salario": "R$ 13.881,85",
     "vagas": "171"
+  },
+  {
+    "id": "a67eea4a94cb8f50",
+    "titulo": "Prefeitura de Arvoredo",
+    "descricao": "SC Vagas até R$ 5.519,19 Vários Cargos Fundamental / Médio / Superior 10/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arvoredo-sc-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas",
+    "uf": "SC",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Arvoredo",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-10",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.519,19",
+    "vagas": "CR"
   },
   {
     "id": "8d3110a735bc88e6",
@@ -13778,6 +14427,33 @@
     "vagas": "4"
   },
   {
+    "id": "836cf101a6d56539",
+    "titulo": "SME - Secretaria Municipal de Educação de Juruena (Prefeitura de Juruena)",
+    "descricao": "MT Vagas até R$ 4.642,85 Vários Cargos Fundamental / Médio / Superior 07 a 09/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-juruena-mt-abre-selecao-para-profissionais-da-educacao-com-salarios-de-ate-4642",
+    "uf": "MT",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "SME - Secretaria Municipal de Educação de Juruena (Prefeitura de Juruena)",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-09",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 4.642,85",
+    "vagas": "CR"
+  },
+  {
     "id": "b87ba28a6124a2a0",
     "titulo": "SES - Secretaria de Estado da Saúde",
     "descricao": "SC 3 vagas até R$ 10.581,16 Médico especialista, Técnico em Enfermagem Técnico / Superior 09/12/2026",
@@ -13834,7 +14510,7 @@
   {
     "id": "63c1d55de94149ef",
     "titulo": "SEDU - Secretaria de Estado da Educação",
-    "descricao": "ES Vagas até R$ 2.300,00 Agente de Integração Escolar Ensino Médio 30/11 a 09/12/2026",
+    "descricao": "ES Vagas até R$ 2.300,00 Agente de Integração Escolar Ensino Médio 09/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/sedu-es-abre-processo-seletivo-para-agente-de-integracao-escolar-com-bolsa-de-2300",
     "uf": "ES",
     "categorias": [
@@ -13884,6 +14560,60 @@
     "pdf_extraido": false,
     "salario": "R$ 2.871,96",
     "vagas": "204"
+  },
+  {
+    "id": "a2183e371653107c",
+    "titulo": "Secretaria Municipal de Assistência Social, Infância, Mulher e Direitos Humanos",
+    "descricao": "AL 1 vaga até R$ 2.200,00 Pedagogo(a) Superior 02 a 09/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-assistencia-social-de-delmiro-gouveia-al-abre-selecao-para-pedagogo",
+    "uf": "AL",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Secretaria Municipal de Assistência Social, Infância, Mulher e Direitos Humanos",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-09",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 2.200,00",
+    "vagas": "1"
+  },
+  {
+    "id": "94f949a7ad8ec382",
+    "titulo": "Secretaria Municipal da Saúde de Senador Pompeu",
+    "descricao": "CE Vagas até R$ 13.314,02 Vários Cargos Fundamental / Médio / Técnico / Superior 09/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-da-saude-de-senador-pompeu-ce-abre-processo-seletivo-para-diversos-cargos",
+    "uf": "CE",
+    "categorias": [
+      "saude"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Secretaria Municipal da Saúde de Senador Pompeu",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-09",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 13.314,02",
+    "vagas": "CR"
   },
   {
     "id": "2d571ed38314bc15",
@@ -14050,7 +14780,7 @@
   {
     "id": "dd7f73662e903a51",
     "titulo": "Prefeitura de Mandaguari",
-    "descricao": "PR 1 vaga até R$ 4.919,11 Enfermeiro Superior 30/11 a 09/12/2026",
+    "descricao": "PR 1 vaga até R$ 4.919,11 Enfermeiro Superior 09/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mandaguari-pr-abre-selecao-para-enfermeiro-com-salario-de-4919",
     "uf": "PR",
     "categorias": [
@@ -14290,6 +15020,33 @@
     "pdf_extraido": false,
     "salario": "R$ 2.215,41",
     "vagas": "1"
+  },
+  {
+    "id": "2b97aa6b0b00fa73",
+    "titulo": "FJBPC - Fundação Jardim Botânico de Poços de Caldas",
+    "descricao": "MG 2 vagas até R$ 5.472,53 Analista Ambiental Superior 09/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/fjbpc-de-pocos-de-caldas-mg-abre-selecao-com-salarios-de-5472",
+    "uf": "MG",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "FJBPC - Fundação Jardim Botânico de Poços de Caldas",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-09",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.472,53",
+    "vagas": "2"
   },
   {
     "id": "52c6ed6b7c080d8c",
@@ -14564,7 +15321,7 @@
   {
     "id": "f35a5b1e398be29c",
     "titulo": "Prefeitura de Água Doce do Norte",
-    "descricao": "ES Vagas até R$ 3.750,41 Professor Superior 30/11 a 08/12/2026",
+    "descricao": "ES Vagas até R$ 3.750,41 Professor Superior 08/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-agua-doce-do-norte-es-anuncia-processo-seletivo-para-professores-com-salarios-de-ate-3750",
     "uf": "ES",
     "categorias": [
@@ -14668,6 +15425,33 @@
     "pdf_extraido": false,
     "salario": "R$ 1.800,00",
     "vagas": "60"
+  },
+  {
+    "id": "6d451de71d1024d6",
+    "titulo": "Prefeitura de Laranjal",
+    "descricao": "MG 1 vaga até R$ 4.102,07 Dentista Superior 08/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-laranjal-mg-abre-processo-seletivo-para-dentista",
+    "uf": "MG",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Laranjal",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-08",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 4.102,07",
+    "vagas": "1"
   },
   {
     "id": "d43ea35b256442a5",
@@ -14861,7 +15645,7 @@
   {
     "id": "b05a657fb3f9bdc3",
     "titulo": "Prefeitura de Candói",
-    "descricao": "PR 51 vagas até R$ 3.382,38 Professor Temporário Médio / Superior 30/11 a 08/12/2026",
+    "descricao": "PR 51 vagas até R$ 3.382,38 Professor Temporário Médio / Superior 08/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-candoi-pr-abre-processo-seletivo-com-51-vagas-para-professores",
     "uf": "PR",
     "categorias": [
@@ -14911,6 +15695,33 @@
     "pdf_extraido": false,
     "salario": "R$ 8.340,33",
     "vagas": "1"
+  },
+  {
+    "id": "671b5c22508b116a",
+    "titulo": "HOB - Hospital Metropolitano Odilon Behrens",
+    "descricao": "MG Cadastro reserva até R$ 18.067,43 Farmacêutico, Médico, Fisioterapeuta Superior 08/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/hospital-metropolitano-odilon-behrens-mg-abre-processos-seletivos-para-cadastro-reserva-em-diversas-especialidades-medicas-e-assistenciais",
+    "uf": "MG",
+    "categorias": [
+      "saude"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "HOB - Hospital Metropolitano Odilon Behrens",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-08",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 18.067,43",
+    "vagas": "CR"
   },
   {
     "id": "3622538890cb0725",
@@ -15643,10 +16454,10 @@
     "vagas": "101"
   },
   {
-    "id": "e098ff1f07df948b",
+    "id": "ccbc1142045fb80b",
     "titulo": "Prefeitura de Macieira",
-    "descricao": "SC 15 vagas até R$ 24.960,42 Vários Cargos Fundamental / Médio / Superior 07/12/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-macieira-sc-abre-processo-seletivo-com-salarios-de-ate-24960",
+    "descricao": "SC 15 vagas até R$ 24.960,42 Vários Cargos Fundamental / Médio / Técnico / Superior 07/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-macieira-sc-abre-processo-seletivo-com-15-vagas-e-salarios-de-ate-24960",
     "uf": "SC",
     "categorias": [
       "geral"
@@ -15749,6 +16560,33 @@
     "pdf_extraido": false,
     "salario": "R$ 3.890,27",
     "vagas": "12"
+  },
+  {
+    "id": "c4865eb8b7035ce1",
+    "titulo": "Prefeitura de Descalvado",
+    "descricao": "SP 1 vaga até R$ 1.645,32 Educador Social Ensino Médio 07/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-descalvado-sp-abre-processo-seletivo-para-educador-social",
+    "uf": "SP",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Descalvado",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-07",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 1.645,32",
+    "vagas": "1"
   },
   {
     "id": "447f73991c5782d9",
@@ -15969,7 +16807,7 @@
   {
     "id": "9ddb9dd9bbe0fa47",
     "titulo": "FURG - Universidade Federal do Rio Grande",
-    "descricao": "RS 13 vagas até R$ 8.340,33 Professor substituto Superior 30/11 a 07/12/2026",
+    "descricao": "RS 13 vagas até R$ 8.340,33 Professor substituto Superior 07/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-processo-seletivo-para-13-vagas-de-professor-substituto",
     "uf": "RS",
     "categorias": [
@@ -16019,6 +16857,33 @@
     "pdf_extraido": false,
     "salario": "R$ 4.750,00",
     "vagas": "CR"
+  },
+  {
+    "id": "b102c5c054f27a4b",
+    "titulo": "FAJ - Fundação Adib Jatene",
+    "descricao": "SP 1 vaga até R$ 7.000,00 Analista Financeiro Júnior Superior 07/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/fundacao-adib-jatene-sp-abre-processo-seletivo-com-remuneracao-de-7000",
+    "uf": "SP",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "FAJ - Fundação Adib Jatene",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-07",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 7.000,00",
+    "vagas": "1"
   },
   {
     "id": "f86e670994ea3dad",
@@ -16400,6 +17265,33 @@
     "vagas": "2"
   },
   {
+    "id": "9da829b97a8493cd",
+    "titulo": "Prefeitura de Delfim Moreira",
+    "descricao": "MG 1 vaga até R$ 3.769,07 Enfermeiro Superior 06/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-delfim-moreira-mg-abre-selecao-para-enfermeiro-com-salario-de-3769",
+    "uf": "MG",
+    "categorias": [
+      "saude"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Delfim Moreira",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-06",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 3.769,07",
+    "vagas": "1"
+  },
+  {
     "id": "604c2db31772d520",
     "titulo": "Prefeitura de Brusque",
     "descricao": "SC 20 vagas até R$ 5.780,10 Vários Cargos Fundamental / Médio / Superior 06/12/2026",
@@ -16562,6 +17454,33 @@
     "vagas": "CR"
   },
   {
+    "id": "409acf5349433ef1",
+    "titulo": "IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará",
+    "descricao": "PA 2 vagas até R$ 5.458,72 Professor substituto Superior 06/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/ifpa-pa-abre-selecao-para-professores-substitutos-com-salarios-acima-de-5-mil",
+    "uf": "PA",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "IFPA - Instituto Federal de Educação, Ciência e Tecnologia do Pará",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-06",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.458,72",
+    "vagas": "2"
+  },
+  {
     "id": "756b9a617de2df1a",
     "titulo": "IFC - Instituto Federal Catarinense",
     "descricao": "SC 1 vaga até R$ 8.340,33 Professor substituto Superior 06/12/2026",
@@ -16586,6 +17505,33 @@
     "anexos": [],
     "pdf_extraido": false,
     "salario": "R$ 8.340,33",
+    "vagas": "1"
+  },
+  {
+    "id": "565ddbbc0b816c44",
+    "titulo": "IFAM - Instituto Federal de Educação, Ciência e Tecnologia do Amazonas",
+    "descricao": "AM 1 vaga até R$ 4.478,03 Professor substituto Superior 06/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/ifam-am-abre-processo-seletivo-para-professor-com-salarios-de-ate-4478-em-itacoatiara",
+    "uf": "AM",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "IFAM - Instituto Federal de Educação, Ciência e Tecnologia do Amazonas",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-06",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 4.478,03",
     "vagas": "1"
   },
   {
@@ -16834,7 +17780,7 @@
   {
     "id": "e511a435f7fb3bbb",
     "titulo": "CMTC - Companhia Municipal de Transportes Coletivos",
-    "descricao": "RJ 100 vagas até R$ 3.592,09 Motorista Fundamental 30/11 a 05/12/2026",
+    "descricao": "RJ 100 vagas até R$ 3.592,09 Motorista Fundamental 05/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/mobi-rio-rj-abre-processo-seletivo-com-100-vagas-para-motorista-padron",
     "uf": "RJ",
     "categorias": [
@@ -16940,10 +17886,10 @@
     "vagas": "1"
   },
   {
-    "id": "f6bb71c73b689434",
+    "id": "8502f36dea530291",
     "titulo": "UFMS - Fundação Universidade Federal de Mato Grosso do Sul",
-    "descricao": "MS 154 vagas até R$ 5.215,39 Vários Cargos Médio / Técnico / Superior 04/12/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/ufms-abre-concurso-publico-para-cargos-tecnico-administrativos-em-educacao",
+    "descricao": "MS 154 vagas até R$ 5.215,39 Vários Cargos Médio / Superior 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/ufms-ms-abre-concurso-publico-para-tecnicos-administrativos-em-educacao-com-vagas-em-varias-cidades",
     "uf": "MS",
     "categorias": [
       "educacao"
@@ -17075,6 +18021,87 @@
     "vagas": "1"
   },
   {
+    "id": "88fc50a05ab004ef",
+    "titulo": "SEMSA - Secretaria Municipal da Saúde de Guarapari",
+    "descricao": "ES 94 vagas até R$ 3.694,57 Vários Cargos Médio / Técnico / Superior 03 a 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarapari-es-abre-processo-seletivo-com-94-vagas-na-saude",
+    "uf": "ES",
+    "categorias": [
+      "saude"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "SEMSA - Secretaria Municipal da Saúde de Guarapari",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 3.694,57",
+    "vagas": "94"
+  },
+  {
+    "id": "a7c7c3565ef982ec",
+    "titulo": "Secretaria Municipal de Educação de Quijingue",
+    "descricao": "BA 45 vagas diretor, vice-diretor escolar Superior 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-quijingue-ba-abre-selecao-interna-com-45-vagas-para-gestao-escolar",
+    "uf": "BA",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Secretaria Municipal de Educação de Quijingue",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "Não informado",
+    "vagas": "45"
+  },
+  {
+    "id": "0ee52a149cf298b9",
+    "titulo": "Secretaria Municipal de Educação de Campo Belo",
+    "descricao": "MG Cadastro reserva Vários Cargos Fundamental / Médio / Superior 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-campo-belo-mg-abre-processo-seletivo-para-formacao-de-cadastro-reserva-em-2027",
+    "uf": "MG",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Secretaria Municipal de Educação de Campo Belo",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "Não informado",
+    "vagas": "CR"
+  },
+  {
     "id": "e0fcbb70ea95ba43",
     "titulo": "Prefeitura de Verê",
     "descricao": "PR 11 vagas até R$ 2.568,41 Professor Médio / Superior 04/12/2026",
@@ -17100,6 +18127,33 @@
     "pdf_extraido": false,
     "salario": "R$ 2.568,41",
     "vagas": "11"
+  },
+  {
+    "id": "2011a12d3c8804d1",
+    "titulo": "Prefeitura de Trindade do Sul",
+    "descricao": "RS 153 vagas até R$ 5.135,54 Vários Cargos Fundamental / Médio / Superior 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-trindade-do-sul-rs-abre-selecao-com-153-vagas-para-a-educacao",
+    "uf": "RS",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Trindade do Sul",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.135,54",
+    "vagas": "153"
   },
   {
     "id": "04e7f8d32d0f8d81",
@@ -17129,6 +18183,33 @@
     "vagas": "61"
   },
   {
+    "id": "d4c196b83f5e2860",
+    "titulo": "Prefeitura de Terra Rica",
+    "descricao": "PR 15 vagas até R$ 5.130,67 Professor Médio / Superior 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-terra-rica-pr-abre-concurso-com-15-vagas-para-professores-e-salarios-de-ate-5130",
+    "uf": "PR",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Terra Rica",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.130,67",
+    "vagas": "15"
+  },
+  {
     "id": "f97cbbbae8988bc3",
     "titulo": "Prefeitura de Santo Antônio da Patrulha",
     "descricao": "RS Vagas até R$ 2.367,20 Cuidador social Médio / Superior 04/12/2026",
@@ -17154,6 +18235,33 @@
     "pdf_extraido": false,
     "salario": "R$ 2.367,20",
     "vagas": "CR"
+  },
+  {
+    "id": "16632323d824a530",
+    "titulo": "Prefeitura de Santana do Acaraú",
+    "descricao": "CE 168 vagas até R$ 5.651,22 Vários Cargos Fundamental / Médio / Técnico / Superior 04/12/2026 a 04/01/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-do-acarau-ce-abre-168-vagas-em-concurso-e-selecao-publica",
+    "uf": "CE",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Santana do Acaraú",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.651,22",
+    "vagas": "168"
   },
   {
     "id": "f15b140c3520cfc2",
@@ -17212,7 +18320,7 @@
   {
     "id": "ac7e28ab722b7958",
     "titulo": "Prefeitura de Pirapora",
-    "descricao": "MG 13 vagas até R$ 3.882,30 Vários Cargos Fundamental 30/11 a 04/12/2026",
+    "descricao": "MG 13 vagas até R$ 3.882,30 Vários Cargos Fundamental 04/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pirapora-mg-abre-selecao-para-tripulacao-de-embarcacao-historica",
     "uf": "MG",
     "categorias": [
@@ -17291,9 +18399,36 @@
     "vagas": "CR"
   },
   {
+    "id": "78ac407e8119eb41",
+    "titulo": "Prefeitura de Nova Santa Rita",
+    "descricao": "RS 2 vagas até R$ 2.632,68 Monitor Social Ensino Médio 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-santa-rita-rs-abre-selecao-para-monitor-social",
+    "uf": "RS",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Nova Santa Rita",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 2.632,68",
+    "vagas": "2"
+  },
+  {
     "id": "6466019399f85299",
     "titulo": "Prefeitura de Nova Resende",
-    "descricao": "MG 41 vagas até R$ 4.425,16 Vários Cargos Fundamental / Médio / Superior 30/11 a 04/12/2026",
+    "descricao": "MG 41 vagas até R$ 4.425,16 Vários Cargos Fundamental / Médio / Superior 04/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-resende-mg-abre-selecao-com-41-vagas-e-salarios-de-ate-4425",
     "uf": "MG",
     "categorias": [
@@ -17347,7 +18482,7 @@
   {
     "id": "c6ad8dfb2160ea2d",
     "titulo": "Prefeitura de Maquiné",
-    "descricao": "RS Cadastro reserva até R$ 1.583,17 Monitor Escolar Fundamental 30/11 a 04/12/2026",
+    "descricao": "RS Cadastro reserva até R$ 1.583,17 Monitor Escolar Fundamental 04/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maquine-rs-abre-selecao-para-monitor-escolar",
     "uf": "RS",
     "categorias": [
@@ -17615,6 +18750,33 @@
     "vagas": "12"
   },
   {
+    "id": "3ba8e7529d028bad",
+    "titulo": "Prefeitura de Cacique Doble",
+    "descricao": "RS 4 vagas até R$ 2.738,59 Professor Médio / Superior 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cacique-doble-rs-abre-vagas-para-professores-em-diversas-areas-de-atuacao",
+    "uf": "RS",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Cacique Doble",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 2.738,59",
+    "vagas": "4"
+  },
+  {
     "id": "dbf822b88d2a5e98",
     "titulo": "Prefeitura de Braço do Trombudo",
     "descricao": "SC Cadastro reserva até R$ 5.615,50 Vários Cargos Fundamental / Médio / Superior 04/12/2026",
@@ -17777,6 +18939,33 @@
     "vagas": "5"
   },
   {
+    "id": "f7d8e1592b24661e",
+    "titulo": "IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul",
+    "descricao": "RS 6 vagas até R$ 8.340,33 Professor substituto Superior 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-processo-seletivo-com-6-vagas-para-professor-substituto-em-bento-goncalves",
+    "uf": "RS",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 8.340,33",
+    "vagas": "6"
+  },
+  {
     "id": "94812992733c1fa4",
     "titulo": "IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
     "descricao": "MG 1 vaga até R$ 8.340,33 Professor Visitante Superior 04/12/2026",
@@ -17828,6 +19017,33 @@
     "anexos": [],
     "pdf_extraido": false,
     "salario": "R$ 5.215,39",
+    "vagas": "1"
+  },
+  {
+    "id": "30ace030fc7b5c27",
+    "titulo": "HRI - Hospital Regional de Itapipoca",
+    "descricao": "CE 1 vaga até R$ 5.616,89 Analista de Laboratório Superior 04/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/isgh-ce-abre-processo-seletivo-para-o-hospital-regional-de-itapipoca",
+    "uf": "CE",
+    "categorias": [
+      "saude"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "HRI - Hospital Regional de Itapipoca",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-04",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.616,89",
     "vagas": "1"
   },
   {
@@ -17887,7 +19103,7 @@
   {
     "id": "cec4903c620fcef6",
     "titulo": "FMS - Fundo Municipal de Saúde de Vila Boa",
-    "descricao": "GO 1 vaga até R$ 2.800,00 Condutor de Ambulância, Técnico de Enfermagem, Supervisor Técnico Médio / Superior 30/11 a 04/12/2026",
+    "descricao": "GO 1 vaga até R$ 2.800,00 Condutor de Ambulância, Técnico de Enfermagem, Supervisor Técnico Médio / Superior 04/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/fms-de-vila-boa-go-abre-selecao-para-cargos-na-saude-e-area-administrativa",
     "uf": "GO",
     "categorias": [
@@ -18182,6 +19398,33 @@
     "vagas": "2"
   },
   {
+    "id": "b3bba1a8608efe7e",
+    "titulo": "Prefeitura de Pedro Gomes",
+    "descricao": "MS 17 vagas até R$ 2.794,16 Vários Cargos Fundamental / Médio / Superior 03/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pedro-gomes-ms-abre-selecao-para-17-vagas-e-cadastro-reserva",
+    "uf": "MS",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Pedro Gomes",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-03",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 2.794,16",
+    "vagas": "17"
+  },
+  {
     "id": "b33075868dc40930",
     "titulo": "Prefeitura de Nova Bandeirantes",
     "descricao": "MT 189 vagas até R$ 4.928,75 Vários Cargos Fundamental / Médio / Técnico / Superior 03/12/2026",
@@ -18288,6 +19531,33 @@
     "pdf_extraido": false,
     "salario": "R$ 14.004,25",
     "vagas": "4"
+  },
+  {
+    "id": "7e9e7ace51c5ad12",
+    "titulo": "Prefeitura de Itueta",
+    "descricao": "MG Vagas até R$ 16.173,21 Vários Cargos Fundamental / Médio / Técnico / Superior 02 a 03/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itueta-mg-abre-processo-seletivo-para-cadastro-reserva-na-saude",
+    "uf": "MG",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Itueta",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-03",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 16.173,21",
+    "vagas": "CR"
   },
   {
     "id": "01ea1aa4beb2971b",
@@ -18506,6 +19776,33 @@
     "vagas": "8"
   },
   {
+    "id": "91362ba88e05a7fd",
+    "titulo": "Prefeitura de Breves",
+    "descricao": "PA 77 vagas até R$ 1.632,12 Vários Cargos Fundamental / Médio / Técnico / Superior 02 a 03/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-breves-pa-abre-processo-seletivo-com-77-vagas-para-a-secretaria-de-saude",
+    "uf": "PA",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Breves",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-03",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 1.632,12",
+    "vagas": "77"
+  },
+  {
     "id": "11998cf3944c999e",
     "titulo": "Prefeitura de Bernardino de Campos",
     "descricao": "SP Vagas até R$ 5.130,00 Vários Cargos Médio / Superior 03/12/2026",
@@ -18558,6 +19855,33 @@
     "pdf_extraido": false,
     "salario": "R$ 8.732,86",
     "vagas": "CR"
+  },
+  {
+    "id": "6933655e33f9bc89",
+    "titulo": "HEMOSC - Centro de Hematologia e Hemoterapia de Santa Catarina",
+    "descricao": "SC 1 vaga até R$ 2.488,46 Técnico em Enfermagem I Ensino Técnico 03/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/hemosc-sc-abre-processo-seletivo-para-tecnico-em-enfermagem-em-blumenau",
+    "uf": "SC",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "HEMOSC - Centro de Hematologia e Hemoterapia de Santa Catarina",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-03",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 2.488,46",
+    "vagas": "1"
   },
   {
     "id": "0f3c62b7a400f55f",
@@ -18965,6 +20289,33 @@
     "vagas": "42"
   },
   {
+    "id": "2482a883b7843552",
+    "titulo": "Secretaria Municipal de Educação de São Félix do Araguaia",
+    "descricao": "MT 201 vagas até R$ 5.159,07 Vários Cargos Fundamental / Médio / Superior 02/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/secretaria-municipal-de-educacao-de-sao-felix-do-araguaia-mt-abre-seletivo-com-201-vagas",
+    "uf": "MT",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Secretaria Municipal de Educação de São Félix do Araguaia",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-02",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.159,07",
+    "vagas": "201"
+  },
+  {
     "id": "884853f3707e2b18",
     "titulo": "SANEFRAI - Autarquia Municipal de Saneamento de Fraiburgo",
     "descricao": "SC Vagas até R$ 6.747,15 Vários Cargos Fundamental / Médio / Superior 02/12/2026",
@@ -19046,6 +20397,33 @@
     "vagas": "3"
   },
   {
+    "id": "95c724f4f0435568",
+    "titulo": "Prefeitura de São Félix do Araguaia",
+    "descricao": "MT 201 vagas para cadastro reserva até R$ 5.159,07 Vários Cargos Fundamental / Médio / Superior 02/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-felix-do-araguaia-mt-abre-selecao-com-201-vagas-para-cadastro-reserva-na-educacao",
+    "uf": "MT",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de São Félix do Araguaia",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-02",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.159,07",
+    "vagas": "201"
+  },
+  {
     "id": "1791009688b27f83",
     "titulo": "Prefeitura de Santa Rosa de Lima",
     "descricao": "SC Cadastro de reserva até R$ 6.311,11 Vários Cargos Fundamental / Médio / Técnico / Superior 02/12/2026",
@@ -19071,6 +20449,33 @@
     "pdf_extraido": false,
     "salario": "R$ 6.311,11",
     "vagas": "CR"
+  },
+  {
+    "id": "ae9449cf144bb6fc",
+    "titulo": "Prefeitura de Riachão das Neves",
+    "descricao": "BA 117 vagas até R$ 5.789,60 Vários Cargos Fundamental / Médio / Técnico / Superior 02/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-riachao-das-neves-ba-abre-117-vagas-na-area-da-saude",
+    "uf": "BA",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Riachão das Neves",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-02",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 5.789,60",
+    "vagas": "117"
   },
   {
     "id": "e2d9fcc0acef2391",
@@ -19102,7 +20507,7 @@
   {
     "id": "987afa34fca3428a",
     "titulo": "Prefeitura de Novo Repartimento",
-    "descricao": "PA 1 vaga até R$ 2.494,94 Técnico em Enfermagem Ensino Técnico 30/11 a 02/12/2026",
+    "descricao": "PA 1 vaga até R$ 2.494,94 Técnico em Enfermagem Ensino Técnico 02/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-novo-repartimento-pa-anuncia-processo-seletivo-para-tecnico-em-enfermagem",
     "uf": "PA",
     "categorias": [
@@ -19210,7 +20615,7 @@
   {
     "id": "99b9edfd83fb296a",
     "titulo": "Prefeitura de João Monlevade",
-    "descricao": "MG 2 vagas até R$ 820,14 por plantão Médico Plantonista Superior 30/11 a 02/12/2026",
+    "descricao": "MG 2 vagas até R$ 820,14 por plantão Médico Plantonista Superior 02/12/2026",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-joao-monlevade-mg-abre-vagas-para-medicos-plantonistas-com-especializacao",
     "uf": "MG",
     "categorias": [
@@ -19614,6 +21019,33 @@
     "vagas": "CR"
   },
   {
+    "id": "434d86a481a11aa0",
+    "titulo": "FMS - Fundo Municipal de Saúde de Rio Bananal",
+    "descricao": "ES Vagas até R$ 17.730,71 Vários Cargos Fundamental / Médio / Técnico / Superior 02/12/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/fundo-municipal-de-saude-de-rio-bananal-es-abre-selecao-para-diversos-cargos-com-salarios-de-ate-17730",
+    "uf": "ES",
+    "categorias": [
+      "saude"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "FMS - Fundo Municipal de Saúde de Rio Bananal",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-02",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 17.730,71",
+    "vagas": "CR"
+  },
+  {
     "id": "e738d6bd0c780018",
     "titulo": "Fhemig - Fundação Hospitalar do Estado de Minas Gerais",
     "descricao": "MG 14 vagas até R$ 7.040,85 Enfermeiro, Médico Superior 02/12/2026",
@@ -19747,6 +21179,33 @@
     "pdf_extraido": false,
     "salario": "R$ 11.778,84",
     "vagas": "10"
+  },
+  {
+    "id": "2ca1e0b0e0e04df6",
+    "titulo": "Unipampa - Universidade Federal do Pampa",
+    "descricao": "RS 1 vaga até R$ 8.340,33 Professor Substituto Superior 01/12/2026 a 06/01/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/unipampa-rs-abre-selecao-para-professor-substituto-em-santana-do-livramento",
+    "uf": "RS",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Unipampa - Universidade Federal do Pampa",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-01",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 8.340,33",
+    "vagas": "1"
   },
   {
     "id": "cd9e72cebedfdbac",
@@ -20017,6 +21476,33 @@
     "pdf_extraido": false,
     "salario": "R$ 2.565,31",
     "vagas": "11"
+  },
+  {
+    "id": "501cf12c93fc8e74",
+    "titulo": "Prefeitura de Jaboticabal",
+    "descricao": "SP 14 vagas até R$ 8.513,17 Gestor Pedagógico de Unidade Escolar, Supervisor de Ensino Superior 01/12/2026 a 07/01/2027",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaboticabal-sp-abre-concurso-com-14-vagas-e-salarios-de-ate-8513",
+    "uf": "SP",
+    "categorias": [
+      "educacao"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de Jaboticabal",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-12-01",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 8.513,17",
+    "vagas": "14"
   },
   {
     "id": "ebe565a05b1dae6f",
@@ -20316,33 +21802,6 @@
     "vagas": "1"
   },
   {
-    "id": "6d94ca359baa341f",
-    "titulo": "Unicamp - Universidade Estadual de Campinas",
-    "descricao": "SP 1 vaga até R$ 16.994,31 Professor Doutor Superior 30/11/2026 a 13/01/2027",
-    "link": "https://www.pciconcursos.com.br/noticias/unicamp-sp-abre-concurso-publico-para-professor-doutor-com-salario-de-ate-16994",
-    "uf": "SP",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Unicamp - Universidade Estadual de Campinas",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-30",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 16.994,31",
-    "vagas": "1"
-  },
-  {
     "id": "a9a3ccb1e1ba3877",
     "titulo": "Unespar - Universidade Estadual do Paraná",
     "descricao": "PR 13 vagas até R$ 7.997,72 Vários Cargos Superior 30/11/2026",
@@ -20382,33 +21841,6 @@
     "subtipo": "concurso",
     "fonte": "PCI Concursos",
     "orgao": "UNESP - Universidade Estadual Paulista Júlio de Mesquita Filho",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-30",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 25.261,98",
-    "vagas": "1"
-  },
-  {
-    "id": "107f2950b5553e7c",
-    "titulo": "Unesp - Universidade Estadual Paulista Júlio de Mesquita Filho",
-    "descricao": "SP 1 vaga até R$ 25.261,98 Professor titular Superior 30/11/2026 a 14/01/2027",
-    "link": "https://www.pciconcursos.com.br/noticias/unesp-sp-concurso-publico-oferece-vaga-para-professor-titular-com-salario-de-25261",
-    "uf": "SP",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Unesp - Universidade Estadual Paulista Júlio de Mesquita Filho",
     "status": "aberto",
     "numero_edital": null,
     "data_publicacao": null,
@@ -20694,33 +22126,6 @@
     "vagas": "1"
   },
   {
-    "id": "010b1ab8bc9a7d4a",
-    "titulo": "UFABC - Fundação Universidade Federal do ABC",
-    "descricao": "SP 79 vagas até R$ 13.753,96 Professor assistente Superior 30/11/2026 a 28/01/2027",
-    "link": "https://www.pciconcursos.com.br/noticias/ufabc-sp-abre-concurso-publico-para-professores",
-    "uf": "SP",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "UFABC - Fundação Universidade Federal do ABC",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-30",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 13.753,96",
-    "vagas": "79"
-  },
-  {
     "id": "4fac51599f02e2ea",
     "titulo": "UEMG - Universidade do Estado de Minas Gerais",
     "descricao": "MG 19 vagas até R$ 6.193,12 Professor de Educação Superior Superior 30/11/2026",
@@ -20853,6 +22258,33 @@
     "anexos": [],
     "pdf_extraido": false,
     "salario": "R$ 25,65",
+    "vagas": "CR"
+  },
+  {
+    "id": "c376b65d30a51d96",
+    "titulo": "Prefeitura de São Martinho",
+    "descricao": "RS Cadastro reserva até R$ 1.508,16 Operário Fundamental 30/11/2026",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-martinho-rs-abre-processo-seletivo-para-cargo-de-operario",
+    "uf": "RS",
+    "categorias": [
+      "geral"
+    ],
+    "tipo": "concurso",
+    "subtipo": "concurso",
+    "fonte": "PCI Concursos",
+    "orgao": "Prefeitura de São Martinho",
+    "status": "aberto",
+    "numero_edital": null,
+    "data_publicacao": null,
+    "data_atualizacao": null,
+    "prazo_submissao": "2026-11-30",
+    "valor_fomento": null,
+    "elegibilidade": [],
+    "modalidades": [],
+    "abrangencia": "estadual",
+    "anexos": [],
+    "pdf_extraido": false,
+    "salario": "R$ 1.508,16",
     "vagas": "CR"
   },
   {
@@ -21720,33 +23152,6 @@
     "vagas": "2"
   },
   {
-    "id": "1c76a55ea20c2037",
-    "titulo": "IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
-    "descricao": "MG 3 vagas até R$ 8.340,33 Professor Visitante Superior 30/11/2026 a 22/01/2027",
-    "link": "https://www.pciconcursos.com.br/noticias/ifmg-mg-abre-vagas-para-professor-visitante-em-computacao-e-fisica",
-    "uf": "MG",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "IFMG - Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-30",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 8.340,33",
-    "vagas": "3"
-  },
-  {
     "id": "5fc7d0e39bb7c8df",
     "titulo": "IFFar - Instituto Federal de Educação, Ciência e Tecnologia Farroupilha",
     "descricao": "RS 2 vagas até R$ 8.058,29 Professor Substituto Superior 30/11/2026",
@@ -21879,33 +23284,6 @@
     "anexos": [],
     "pdf_extraido": false,
     "salario": "R$ 7.000,00",
-    "vagas": "5"
-  },
-  {
-    "id": "af9b13b626955cf4",
-    "titulo": "DPE - Defensoria Pública do Estado do Amazonas",
-    "descricao": "AM 5 vagas até R$ 8.006,38 Vários Cargos Médio / Técnico / Superior 30/11/2026 a 04/01/2027",
-    "link": "https://www.pciconcursos.com.br/noticias/dpe-am-abre-concurso-publico-com-salarios-de-ate-8006",
-    "uf": "AM",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "DPE - Defensoria Pública do Estado do Amazonas",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-30",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 8.006,38",
     "vagas": "5"
   },
   {
@@ -22042,816 +23420,6 @@
     "pdf_extraido": false,
     "salario": "Não informado",
     "vagas": "310"
-  },
-  {
-    "id": "0e36897d5c28188a",
-    "titulo": "UTFPR - Universidade Tecnológica Federal do Paraná",
-    "descricao": "PR 2 vagas até R$ 8.340,33 Professor substituto Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/utfpr-abre-selecao-para-professores-substitutos-em-apucarana",
-    "uf": "PR",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "UTFPR - Universidade Tecnológica Federal do Paraná",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 8.340,33",
-    "vagas": "2"
-  },
-  {
-    "id": "59250f38fcbfbf2d",
-    "titulo": "UFV - Universidade Federal de Viçosa",
-    "descricao": "MG 1 vaga até R$ 13.288,85 Professor Assistente A Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/ufv-mg-abre-concurso-publico-para-docente-na-area-de-representacao-grafica",
-    "uf": "MG",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "UFV - Universidade Federal de Viçosa",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 13.288,85",
-    "vagas": "1"
-  },
-  {
-    "id": "bbec211d547e994b",
-    "titulo": "UERGS - Universidade Estadual do Rio Grande do Sul",
-    "descricao": "RS 2 vagas Professor voluntário Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/uergs-rs-abre-processo-seletivo-para-professores-voluntarios-em-alegrete",
-    "uf": "RS",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "UERGS - Universidade Estadual do Rio Grande do Sul",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "Não informado",
-    "vagas": "2"
-  },
-  {
-    "id": "0348fc3d249741e9",
-    "titulo": "UEMASUL - Universidade Estadual da Região Tocantina do Maranhão",
-    "descricao": "MA 3 vagas + 24 vagas de CR até R$ 4.216,81 Professor substituto Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/uemasul-ma-abre-processos-seletivos-para-professores-substitutos-em-diversas-areas",
-    "uf": "MA",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "UEMASUL - Universidade Estadual da Região Tocantina do Maranhão",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 4.216,81",
-    "vagas": "3"
-  },
-  {
-    "id": "f78894b5c595cb70",
-    "titulo": "SAMU - Serviço de Atendimento Móvel de Urgência",
-    "descricao": "SC 1 vaga até R$ 2.232,30 Auxiliar de Higienização Fundamental 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/fahece-sc-anuncia-processos-seletivos-para-o-samu-em-florianopolis-e-blumenau",
-    "uf": "SC",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "SAMU - Serviço de Atendimento Móvel de Urgência",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 2.232,30",
-    "vagas": "1"
-  },
-  {
-    "id": "911a3cdc0558f70d",
-    "titulo": "Prefeitura de Teodoro Sampaio",
-    "descricao": "SP Vagas até R$ 3.229,78 Vários Cargos Fundamental / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-teodoro-sampaio-sp-abre-processos-seletivos-para-cadastro-reserva",
-    "uf": "SP",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Teodoro Sampaio",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 3.229,78",
-    "vagas": "CR"
-  },
-  {
-    "id": "57369fa714722600",
-    "titulo": "Prefeitura de Serra Grande",
-    "descricao": "PB 41 vagas até R$ 3.651,00 Vários Cargos Fundamental / Médio / Técnico / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-serra-grande-pb-retifica-concurso-publico-com-vagas-para-diversos-cargos",
-    "uf": "PB",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Serra Grande",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 3.651,00",
-    "vagas": "41"
-  },
-  {
-    "id": "13e786f8943a270c",
-    "titulo": "Prefeitura de Rio Negro",
-    "descricao": "PR 1 vaga até R$ 3.783,76 Auxiliar de Saúde Bucal Fundamental 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rio-negro-pr-abre-selecao-para-auxiliar-de-saude-bucal",
-    "uf": "PR",
-    "categorias": [
-      "saude"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Rio Negro",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 3.783,76",
-    "vagas": "1"
-  },
-  {
-    "id": "56966cf7391bdc05",
-    "titulo": "Prefeitura de Rancho Queimado",
-    "descricao": "SC Vagas até R$ 5.111,16 Vários Cargos Fundamental / Médio / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rancho-queimado-sc-abre-processo-seletivo-para-formacao-de-cadastro-de-reserva",
-    "uf": "SC",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Rancho Queimado",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 5.111,16",
-    "vagas": "CR"
-  },
-  {
-    "id": "9de7d6a45b204af1",
-    "titulo": "Prefeitura de Rancho Queimado",
-    "descricao": "SC 2 vagas até R$ 14.518,37 Fisioterapeuta, Odontólogo, Técnico em Enfermagem Técnico / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rancho-queimado-sc-abre-selecao-para-cargos-de-niveis-medio-tecnico-e-superior",
-    "uf": "SC",
-    "categorias": [
-      "saude"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Rancho Queimado",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 14.518,37",
-    "vagas": "2"
-  },
-  {
-    "id": "b6b208d1ec01968f",
-    "titulo": "Prefeitura de Pinhalzinho",
-    "descricao": "SP 19 vagas até R$ 7.723,14 Vários Cargos Fundamental / Médio / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinhalzinho-sp-abre-concurso-publico-com-salarios-de-ate-7723",
-    "uf": "SP",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Pinhalzinho",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 7.723,14",
-    "vagas": "19"
-  },
-  {
-    "id": "018a425001a8f1b1",
-    "titulo": "Prefeitura de Onda Verde",
-    "descricao": "SP 4 vagas até R$ 4.104,00 Vários Cargos Fundamental / Médio / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-onda-verde-sp-abre-processo-seletivo-com-salarios-de-ate-4104",
-    "uf": "SP",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Onda Verde",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 4.104,00",
-    "vagas": "4"
-  },
-  {
-    "id": "0f0d520ecad41e68",
-    "titulo": "Prefeitura de Mirim Doce",
-    "descricao": "SC 6 vagas até R$ 5.998,72 Vários Cargos Fundamental / Médio / Técnico / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mirim-doce-sc-abre-processo-seletivo-com-vagas-imediatas-e-cadastro-de-reserva",
-    "uf": "SC",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Mirim Doce",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 5.998,72",
-    "vagas": "6"
-  },
-  {
-    "id": "661d4c77f75add7e",
-    "titulo": "Prefeitura de Ibirama",
-    "descricao": "SC 10 vagas até R$ 20.364,15 Vários Cargos Fundamental / Médio / Técnico / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ibirama-sc-abre-concurso-publico-com-salarios-de-ate-20364",
-    "uf": "SC",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Ibirama",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 20.364,15",
-    "vagas": "10"
-  },
-  {
-    "id": "afa8841ff39ac601",
-    "titulo": "Prefeitura de Ibirama",
-    "descricao": "SC Vagas até R$ 5.724,76 Agente Comunitário de Saúde, Agente de Combate às Endemias, Enfermeiro Médio / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/municipio-de-ibirama-sc-abre-concurso-publico-para-cadastro-de-reserva",
-    "uf": "SC",
-    "categorias": [
-      "saude"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Ibirama",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 5.724,76",
-    "vagas": "CR"
-  },
-  {
-    "id": "a918495f1666752c",
-    "titulo": "Prefeitura de Formosa do Rio Preto",
-    "descricao": "BA 68 vagas até R$ 1.808,33 Vários Cargos Ensino Técnico 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-formosa-do-rio-preto-ba-abre-processo-seletivo-para-profissionais-da-saude",
-    "uf": "BA",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Formosa do Rio Preto",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 1.808,33",
-    "vagas": "68"
-  },
-  {
-    "id": "27f84f92c00fb1cb",
-    "titulo": "Prefeitura de Cristais Paulista",
-    "descricao": "SP Cadastro de reserva até R$ 2.344,97 Professor de Educação Básica II, Inspetor de Alunos, Eletricista Fundamental / Médio / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cristais-paulista-sp-abre-concurso-publico-para-cadastro-de-reserva",
-    "uf": "SP",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Cristais Paulista",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 2.344,97",
-    "vagas": "CR"
-  },
-  {
-    "id": "3b34f6488cad79ec",
-    "titulo": "Prefeitura de Caxias do Sul",
-    "descricao": "RS 24 vagas até R$ 19.787,77 Vários Cargos Médio / Técnico / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caxias-do-sul-rs-divulga-editais-de-concurso-publico",
-    "uf": "RS",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Caxias do Sul",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 19.787,77",
-    "vagas": "24"
-  },
-  {
-    "id": "629d0482ef16518a",
-    "titulo": "Prefeitura de Alvinlândia",
-    "descricao": "SP Vagas até R$ 9.742,35 Vários Cargos Médio / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alvinlandia-sp-abre-processo-seletivo-com-salarios-de-ate-9742",
-    "uf": "SP",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Prefeitura de Alvinlândia",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 9.742,35",
-    "vagas": "CR"
-  },
-  {
-    "id": "ed4c9b40352d5fa0",
-    "titulo": "IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins",
-    "descricao": "TO Vagas até R$ 8.992,93 Professor Substituto Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/ifto-abre-processo-seletivo-para-professores-substitutos-em-lagoa-da-confusao",
-    "uf": "TO",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "IFTO - Instituto Federal de Educação, Ciência e Tecnologia do Tocantins",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 8.992,93",
-    "vagas": "CR"
-  },
-  {
-    "id": "e5bf4b64b1fe2a62",
-    "titulo": "IFPB - Instituto Federal de Educação, Ciência e Tecnologia da Paraíba",
-    "descricao": "PB 1 vaga até R$ 4.326,60 Professor substituto Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/ifpb-abre-selecao-para-professor-substituto-de-informatica-no-campus-monteiro",
-    "uf": "PB",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "IFPB - Instituto Federal de Educação, Ciência e Tecnologia da Paraíba",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 4.326,60",
-    "vagas": "1"
-  },
-  {
-    "id": "e5f5057d324d2cdc",
-    "titulo": "IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul",
-    "descricao": "MS 4 vagas até R$ 9.532,33 Professor substituto Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/ifms-ms-abre-selecao-para-professores-substitutos-no-campus-tres-lagoas",
-    "uf": "MS",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "IFMS - Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso do Sul",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 9.532,33",
-    "vagas": "4"
-  },
-  {
-    "id": "36b69df4d5974ed3",
-    "titulo": "IFCE - Instituto Federal de Educação, Ciência e Tecnologia do Ceará",
-    "descricao": "CE 1 vaga até R$ 8.340,33 Professor substituto Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/ifce-abre-selecao-para-professor-substituto-de-lingua-portuguesa-em-tiangua",
-    "uf": "CE",
-    "categorias": [
-      "educacao"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "IFCE - Instituto Federal de Educação, Ciência e Tecnologia do Ceará",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 8.340,33",
-    "vagas": "1"
-  },
-  {
-    "id": "d1be49433413e579",
-    "titulo": "HEMOSC",
-    "descricao": "SC 1 vaga até R$ 5.441,61 Biomédico I, Biólogo I, Bioquímico/Farmacêutico I Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-processo-seletivo-com-salario-de-5441-para-nivel-superior",
-    "uf": "SC",
-    "categorias": [
-      "saude"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "HEMOSC",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 5.441,61",
-    "vagas": "1"
-  },
-  {
-    "id": "4ed25888f1e91023",
-    "titulo": "FAEPU - Fundação de Assistência, Estudo e Pesquisa de Uberlândia",
-    "descricao": "MG Vagas até R$ 6.062,29 Vários Cargos Fundamental / Médio / Técnico / Superior Reaberto até 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/faepu-mg-abre-processo-seletivo-em-araguari-para-diversos-niveis-de-escolaridade",
-    "uf": "MG",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "FAEPU - Fundação de Assistência, Estudo e Pesquisa de Uberlândia",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 6.062,29",
-    "vagas": "CR"
-  },
-  {
-    "id": "fca0466b06f38a39",
-    "titulo": "Câmara de Tambaú",
-    "descricao": "SP 1 vaga até R$ 6.423,46 Procurador Jurídico, Auxiliar de Limpeza e Serviços Externos Fundamental / Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/camara-de-tambau-sp-abre-concurso-publico-com-salarios-de-ate-6423",
-    "uf": "SP",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Câmara de Tambaú",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 6.423,46",
-    "vagas": "1"
-  },
-  {
-    "id": "95fb83428d945666",
-    "titulo": "Câmara de Portel",
-    "descricao": "PA 27 vagas até R$ 4.723,31 Vários Cargos Fundamental / Médio / Técnico / Superior Prorrogado até 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/camara-de-portel-pa-retifica-edital-de-concurso-publico",
-    "uf": "PA",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Câmara de Portel",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 4.723,31",
-    "vagas": "27"
-  },
-  {
-    "id": "e2a355301d92bb78",
-    "titulo": "Câmara de Areia",
-    "descricao": "PB 4 vagas até R$ 1.621,00 Auxiliar de Serviços Gerais, Auxiliar Administrativo Fundamental / Médio 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/camara-de-areia-pb-abre-concurso-para-auxiliar-de-servicos-gerais-e-auxiliar-administrativo",
-    "uf": "PB",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "Câmara de Areia",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 1.621,00",
-    "vagas": "4"
-  },
-  {
-    "id": "f0ba82e323e53d02",
-    "titulo": "CONSCENSUL - Consórcio Público da Região Sertão Centro Sul",
-    "descricao": "CE 9 vagas até R$ 5.500,00 Vários Cargos Superior 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/conscensul-ce-abre-concurso-publico-com-vagas-de-nivel-superior-em-lavras-da-mangabeira",
-    "uf": "CE",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "CONSCENSUL - Consórcio Público da Região Sertão Centro Sul",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 5.500,00",
-    "vagas": "9"
-  },
-  {
-    "id": "7a37895e94c02766",
-    "titulo": "CIOP - Consórcio Intermunicipal do Oeste Paulista",
-    "descricao": "SP 21 vagas até R$ 2.522,36 Motorista Condutor de Ambulância, Técnico em Enfermagem Médio / Técnico 29/11/2026",
-    "link": "https://www.pciconcursos.com.br/noticias/ciop-sp-abre-concurso-publico-para-motoristas-e-tecnicos-em-enfermagem",
-    "uf": "SP",
-    "categorias": [
-      "geral"
-    ],
-    "tipo": "concurso",
-    "subtipo": "concurso",
-    "fonte": "PCI Concursos",
-    "orgao": "CIOP - Consórcio Intermunicipal do Oeste Paulista",
-    "status": "aberto",
-    "numero_edital": null,
-    "data_publicacao": null,
-    "data_atualizacao": null,
-    "prazo_submissao": "2026-11-29",
-    "valor_fomento": null,
-    "elegibilidade": [],
-    "modalidades": [],
-    "abrangencia": "estadual",
-    "anexos": [],
-    "pdf_extraido": false,
-    "salario": "R$ 2.522,36",
-    "vagas": "21"
   },
   {
     "id": "38300c37e203c878",
