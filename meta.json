@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-19T14:59:52Z",
-  "total_editais": 967,
+  "atualizado_em": "2026-12-20T15:09:57Z",
+  "total_editais": 988,
   "por_tipo": {
     "fomento": 161,
-    "concurso": 806
+    "concurso": 827
   },
   "por_fonte": {
     "FAPEAL": 37,
@@ -12,7 +12,7 @@
     "FAPEMA": 33,
     "FAPESQ": 9,
     "FAPITEC": 12,
-    "PCI Concursos": 806
+    "PCI Concursos": 827
   },
   "pdfs_processados": 30,
   "fontes_execucao": {
@@ -39,9 +39,8 @@
     },
     "FAPITEC": {
       "slug": "fapitec",
-      "status": "cache_preservado",
-      "quantidade": 12,
-      "aviso": "Coleta retornou 0 itens; registros anteriores preservados."
+      "status": "ok",
+      "quantidade": 12
     },
     "FAPESQ": {
       "slug": "fapesq",
@@ -52,7 +51,7 @@
     "PCI Concursos": {
       "slug": "pci",
       "status": "ok",
-      "quantidade": 806
+      "quantidade": 827
     }
   }
 }
