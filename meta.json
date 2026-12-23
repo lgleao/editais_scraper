@@ -1,18 +1,18 @@
 {
-  "atualizado_em": "2026-12-22T16:35:21Z",
-  "total_editais": 1025,
+  "atualizado_em": "2026-12-23T16:25:43Z",
+  "total_editais": 1072,
   "por_tipo": {
-    "fomento": 161,
-    "concurso": 864
+    "fomento": 162,
+    "concurso": 910
   },
   "por_fonte": {
     "FAPEAL": 37,
     "CONFAP": 10,
+    "FAPITEC": 13,
     "FAPESB": 60,
     "FAPEMA": 33,
     "FAPESQ": 9,
-    "FAPITEC": 12,
-    "PCI Concursos": 864
+    "PCI Concursos": 910
   },
   "pdfs_processados": 30,
   "fontes_execucao": {
@@ -40,7 +40,7 @@
     "FAPITEC": {
       "slug": "fapitec",
       "status": "ok",
-      "quantidade": 12
+      "quantidade": 13
     },
     "FAPESQ": {
       "slug": "fapesq",
@@ -51,7 +51,7 @@
     "PCI Concursos": {
       "slug": "pci",
       "status": "ok",
-      "quantidade": 864
+      "quantidade": 910
     }
   }
 }
