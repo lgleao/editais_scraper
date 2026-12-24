@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-23T16:25:43Z",
-  "total_editais": 1072,
+  "atualizado_em": "2026-12-24T16:15:45Z",
+  "total_editais": 1110,
   "por_tipo": {
     "fomento": 162,
-    "concurso": 910
+    "concurso": 948
   },
   "por_fonte": {
     "FAPEAL": 37,
@@ -12,7 +12,7 @@
     "FAPESB": 60,
     "FAPEMA": 33,
     "FAPESQ": 9,
-    "PCI Concursos": 910
+    "PCI Concursos": 948
   },
   "pdfs_processados": 30,
   "fontes_execucao": {
@@ -51,7 +51,7 @@
     "PCI Concursos": {
       "slug": "pci",
       "status": "ok",
-      "quantidade": 910
+      "quantidade": 948
     }
   }
 }
