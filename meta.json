@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-30T18:55:38Z",
-  "total_editais": 1213,
+  "atualizado_em": "2026-12-31T17:06:25Z",
+  "total_editais": 1241,
   "por_tipo": {
     "fomento": 162,
-    "concurso": 1051
+    "concurso": 1079
   },
   "por_fonte": {
     "FAPEAL": 37,
@@ -12,7 +12,7 @@
     "FAPESB": 60,
     "FAPEMA": 33,
     "FAPESQ": 9,
-    "PCI Concursos": 1051
+    "PCI Concursos": 1079
   },
   "pdfs_processados": 30,
   "fontes_execucao": {
@@ -34,9 +34,8 @@
     },
     "FAPEMA": {
       "slug": "fapema",
-      "status": "erro_cache_preservado",
-      "quantidade": 33,
-      "erro": "HTTPSConnectionPool(host='www.fapema.br', port=443): Max retries exceeded with url: /wp-json/wp/v2/categories?per_page=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.fapema.br', port=443) at 0x7ff32aaae210>, 'Connection to www.fapema.br timed out. (connect timeout=18)'))"
+      "status": "ok",
+      "quantidade": 33
     },
     "FAPITEC": {
       "slug": "fapitec",
@@ -53,7 +52,7 @@
     "PCI Concursos": {
       "slug": "pci",
       "status": "ok",
-      "quantidade": 1051
+      "quantidade": 1079
     }
   }
 }
